@@ -22,44 +22,65 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Download archive segments from GitHub API
+        uses: actions/github-script@v7
         with:
-          ref: main
+          script: |
+            const fs = require('fs');
+            const paths = [
+              'archive/segment-01.txt',
+              'archive/segment-02.txt',
+              'archive/segment-03.txt',
+              'archive/v2-04.txt',
+              'archive/seg-06.txt',
+              'archive/seg-07.txt',
+              'archive/seg-08.txt',
+              'archive/seg-09.txt',
+              'archive/seg-10.txt',
+              'archive/seg-11a.txt',
+              'archive/seg-11b.txt',
+              'archive/seg-11c.txt',
+              'archive/seg-11d.txt',
+              'archive/seg-11e.txt',
+              'archive/seg-12a.txt',
+              'archive/seg-12b.txt',
+              'archive/seg-12c.txt',
+              'archive/seg-12d.txt',
+              'archive/seg-12e.txt',
+              'archive/seg-12f.txt',
+              'archive/seg-12g.txt',
+              'archive/seg-12h.txt',
+              'archive/seg-12i.txt',
+              'archive/seg-12j.txt',
+              'archive/seg-12k.txt'
+            ];
+            let encoded = '';
+            for (const path of paths) {
+              const response = await github.rest.repos.getContent({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                path,
+                ref: 'main'
+              });
+              if (Array.isArray(response.data) || response.data.type !== 'file') {
+                throw new Error('Expected a file at ' + path);
+              }
+              encoded += Buffer.from(response.data.content.replace(/\s/g, ''), 'base64').toString('utf8');
+              core.info('Fetched ' + path);
+            }
+            if (encoded.length !== 49860) {
+              throw new Error('Unexpected archive payload length: ' + encoded.length);
+            }
+            const zip = Buffer.from(encoded, 'base64');
+            if (zip.length !== 37395) {
+              throw new Error('Unexpected ZIP size: ' + zip.length);
+            }
+            fs.writeFileSync('/tmp/site.zip', zip);
 
-      - name: Rebuild and validate website archive
+      - name: Validate and extract website
         shell: bash
         run: |
           set -euo pipefail
-          cat \
-            archive/segment-01.txt \
-            archive/segment-02.txt \
-            archive/segment-03.txt \
-            archive/v2-04.txt \
-            archive/seg-06.txt \
-            archive/seg-07.txt \
-            archive/seg-08.txt \
-            archive/seg-09.txt \
-            archive/seg-10.txt \
-            archive/seg-11a.txt \
-            archive/seg-11b.txt \
-            archive/seg-11c.txt \
-            archive/seg-11d.txt \
-            archive/seg-11e.txt \
-            archive/seg-12a.txt \
-            archive/seg-12b.txt \
-            archive/seg-12c.txt \
-            archive/seg-12d.txt \
-            archive/seg-12e.txt \
-            archive/seg-12f.txt \
-            archive/seg-12g.txt \
-            archive/seg-12h.txt \
-            archive/seg-12i.txt \
-            archive/seg-12j.txt \
-            archive/seg-12k.txt > /tmp/site.zip.b64
-
-          test "$(wc -c < /tmp/site.zip.b64 | tr -d ' ')" = "49860"
-          base64 --decode /tmp/site.zip.b64 > /tmp/site.zip
           unzip -tq /tmp/site.zip
           mkdir -p /tmp/unpacked ./site
           unzip -q /tmp/site.zip -d /tmp/unpacked
