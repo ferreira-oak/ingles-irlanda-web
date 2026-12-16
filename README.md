@@ -41,3 +41,8 @@ A autenticação e a sincronização utilizam Supabase. A configuração públic
 ## Estado de homologação da V2
 
 O indicador exibido no painel mede o tempo registrado pelo cronômetro de dever de casa (não estima o tempo gasto fora dele). O workflow de Pull Request faz checkout explícito do SHA da branch de origem para evitar depender de uma referência temporária de merge.
+
+
+## Corrigir sincronização do progresso entre dispositivos
+
+Se o status mostrar falha na nuvem, execute o script `supabase/learning-progress.sql` no SQL Editor do projeto Supabase. Ele cria a tabela `learning_progress`, ativa RLS e limita leitura/gravação ao próprio usuário autenticado. Não concede acesso anônimo nem exclusão de progresso.
