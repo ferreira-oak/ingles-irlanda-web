@@ -23,6 +23,18 @@
     return currentUser ? `${key}:${currentUser.id}` : key;
   }
 
+  function hasProgressData(value) {
+    if (!value || typeof value !== "object") return false;
+    const checks = Object.values(value.dayChecks || {}).some(items => Array.isArray(items) && items.some(Boolean));
+    const variations = Object.values(value.variations || {}).some(items => Array.isArray(items) && items.some(item => String(item || "").trim()));
+    const quiz = Number(value.quiz?.total || 0) > 0;
+    const flashcards = (value.flashcards?.known || []).length > 0 || (value.flashcards?.review || []).length > 0;
+    const tests = Object.keys(value.tests || {}).length > 0;
+    const weeks = Object.values(value.weeks || {}).some(Boolean);
+    const sessions = (value.studySessions || []).length > 0;
+    return checks || variations || quiz || flashcards || tests || weeks || sessions;
+  }
+
   const storage = nativeStorage ? {
     getItem: key => nativeStorage.getItem(scopedKey(key)),
     setItem: (key, value) => nativeStorage.setItem(scopedKey(key), value),
@@ -173,28 +185,34 @@
       return;
     }
 
-    if (data && data.progress) {
-      progress = LearningCore.loadProgress({ getItem: () => JSON.stringify(data.progress) });
-    } else {
-      const local = nativeStorage?.getItem(`${STORAGE_KEY}:${user.id}`);
-      const guest = nativeStorage?.getItem(STORAGE_KEY);
-      if (local) {
-        progress = LearningCore.loadProgress({ getItem: () => local });
-      } else if (guest) {
-        progress = LearningCore.loadProgress({ getItem: () => guest });
-        migratedGuestProgress = true;
-      }
-    }
+    const cloudProgress = data?.progress
+      ? LearningCore.loadProgress({ getItem: () => JSON.stringify(data.progress) })
+      : null;
+    const localRaw = nativeStorage?.getItem(`${STORAGE_KEY}:${user.id}`) || nativeStorage?.getItem(STORAGE_KEY);
+    const localProgress = localRaw
+      ? LearningCore.loadProgress({ getItem: () => localRaw })
+      : null;
 
-    LearningCore.saveProgress(progress, storage);
-    if (migratedGuestProgress) {
-      try { nativeStorage?.removeItem(STORAGE_KEY); } catch (_) {}
+    // Never replace a useful local backup with an empty cloud row.
+    if (cloudProgress && hasProgressData(cloudProgress)) {
+      progress = cloudProgress;
+      migratedGuestProgress = false;
+    } else if (localProgress && hasProgressData(localProgress)) {
+      progress = localProgress;
+      migratedGuestProgress = true;
+    } else {
+      progress = cloudProgress || localProgress || LearningCore.createEmptyProgress();
       migratedGuestProgress = false;
     }
 
+    LearningCore.saveProgress(progress, storage);
     syncReady = true;
-    if (!data) await saveCloudProgress();
-    else if ($("#saveStatus")) $("#saveStatus").textContent = "Progresso sincronizado";
+    if (!data || migratedGuestProgress) {
+      const saved = await saveCloudProgress();
+      if (saved && migratedGuestProgress) migratedGuestProgress = false;
+    } else if ($("#saveStatus")) {
+      $("#saveStatus").textContent = "Progresso sincronizado";
+    }
 
     renderProgress();
     renderWeek();
