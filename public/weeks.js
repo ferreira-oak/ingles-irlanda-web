@@ -997,4 +997,1754 @@ window.CURRICULUM = {
     },
     {
       "id": 4,
-      "title": "Comida, compras e dinheiro",
+      "title": "Comida, compras e dinheiro",      "objective": "Pedir comida, entender preços, comprar itens básicos e resolver pagamentos.",
+      "patterns": [
+        [
+          "Can I have...?",
+          "Can I have a chicken sandwich?"
+        ],
+        [
+          "I'd like...",
+          "I'd like a tea, please."
+        ],
+        [
+          "How much is...?",
+          "How much is this?"
+        ],
+        [
+          "Do you have...?",
+          "Do you have a smaller size?"
+        ],
+        [
+          "Can I pay by card?",
+          "Can I pay by card?"
+        ],
+        [
+          "That's all, thanks.",
+          "That's all, thanks."
+        ]
+      ],
+      "vocab": [
+        [
+          "menu",
+          "cardápio"
+        ],
+        [
+          "bill",
+          "conta"
+        ],
+        [
+          "receipt",
+          "recibo"
+        ],
+        [
+          "cash",
+          "dinheiro em espécie"
+        ],
+        [
+          "card",
+          "cartão"
+        ],
+        [
+          "change",
+          "troco"
+        ],
+        [
+          "size",
+          "tamanho"
+        ],
+        [
+          "cheap",
+          "barato"
+        ],
+        [
+          "expensive",
+          "caro"
+        ],
+        [
+          "queue",
+          "fila"
+        ]
+      ],
+      "days": [
+        [
+          "No café",
+          "Peça uma bebida e algo para comer.",
+          "I'd like... / Can I have...?",
+          "I'd like a flat white and a cheese sandwich, please.",
+          "Complete: I'd ___ a coffee, please.",
+          "like — \"I'd like\" (Eu gostaria) é sempre seguido de \"like\", não \"want\".",
+          "Peça três itens diferentes de um cardápio imaginário.",
+          [
+            "like",
+            "want",
+            "liking"
+          ],
+          0
+        ],
+        [
+          "No restaurante",
+          "Peça mesa, comida e conta.",
+          "Could we have the menu? / The bill, please.",
+          "Could we have the menu, please? I'd like the soup. Could we have the bill?",
+          "Complete: Could we have ___ bill, please?",
+          "the — \"the bill\" refere-se à conta específica da sua mesa.",
+          "Faça um diálogo de restaurante com seis falas.",
+          [
+            "the",
+            "an",
+            "at"
+          ],
+          0
+        ],
+        [
+          "Preferências alimentares",
+          "Explique restrições ou preferências alimentares.",
+          "I don't eat... / Does this contain...?",
+          "I don't eat meat. Does this contain nuts?",
+          "Complete: Does this ___ milk?",
+          "contain — Com \"Does\", o verbo principal volta à forma base (contain).",
+          "Pratique perguntar sobre ingredientes de três pratos.",
+          [
+            "contain",
+            "contains",
+            "containing"
+          ],
+          0
+        ],
+        [
+          "Preços e compras",
+          "Pergunte preços e compare produtos.",
+          "How much is...? / How much are...?",
+          "How much is this jacket? How much are these shoes?",
+          "Complete: How much ___ these apples?",
+          "are — \"these apples\" está no plural, então usamos \"are\".",
+          "Simule comprar três produtos e perguntar os preços.",
+          [
+            "are",
+            "is",
+            "am"
+          ],
+          0
+        ],
+        [
+          "Tamanhos e troca",
+          "Experimente roupa e pergunte sobre tamanhos.",
+          "Do you have this in...? / Can I try it on?",
+          "Do you have this in medium? Can I try it on?",
+          "Complete: Can I ___ it on?",
+          "try — \"try it on\" significa experimentar uma roupa.",
+          "Faça uma conversa em uma loja de roupas.",
+          [
+            "try",
+            "trying",
+            "tries"
+          ],
+          0
+        ],
+        [
+          "Pagamento e recibo",
+          "Pague e confirme o valor.",
+          "Can I pay by card? / Could I have a receipt?",
+          "Can I pay by card? Could I have a receipt, please?",
+          "Complete: Can I pay ___ card?",
+          "by — \"pay by card\" (pagar com cartão) ou \"pay in cash\" (em dinheiro).",
+          "Simule pagar uma compra e conferir o recibo.",
+          [
+            "by",
+            "on",
+            "for"
+          ],
+          0
+        ],
+        [
+          "Revisão: café e lojas",
+          "Faça um pedido e depois compre um item.",
+          "Ordering and shopping roleplay",
+          "I'd like a tea, please. How much is this jacket? Can I pay by card? That's all, thanks.",
+          "Qual resposta está natural para: \"What would you like? How much is it?\"",
+          "Respostas pessoais usando I'd like... e It's...",
+          "Grave dois diálogos: café e loja.",
+          [
+            "I'd like a tea, please. / It's four euros.",
+            "I want tea. / Four money.",
+            "Me like tea. / Cost four."
+          ],
+          0
+        ]
+      ],
+      "pronunciationTip": "Destaque o item pedido e a palavra \"please\": \"I'd like a FLAT WHITE and a CHEESE SANDWICH, please.\" Números e valores ganham ênfase no diálogo.",
+      "simulation": {
+        "title": "Pedindo em um café e pagando em Dublin",
+        "turns": [
+          {
+            "speaker": "Interlocutor",
+            "line": "Hi there! What can I get for you today?",
+            "options": [
+              [
+                "Hi! I'd like a flat white and a cheese sandwich, please. Does it contain nuts?",
+                "adequada",
+                "Adequada: pedido claro, educado e com pergunta sobre ingredientes. Resposta seguinte: No nuts in the sandwich! That's eight euros fifty. Anything else?"
+              ],
+              [
+                "I want one coffee and sandwich. Have nuts?",
+                "parcialmente adequada",
+                "Parcialmente adequada: o atendente entende o pedido e a dúvida. Para soar mais natural e educado, prefira \"I'd like...\" e \"Does this contain...?\". Resposta seguinte: No nuts! That comes to eight fifty. Would you like anything else?"
+              ],
+              [
+                "Where is the boarding gate?",
+                "inadequada",
+                "Inadequada: fora do contexto de um café. Resposta seguinte: Haha, you're in a café, not the airport! What would you like to order?"
+              ]
+            ]
+          },
+          {
+            "speaker": "Interlocutor",
+            "line": "That's eight euros fifty. How would you like to pay?",
+            "options": [
+              [
+                "That's all, thanks. Can I pay by card? Could I have a receipt, please?",
+                "adequada",
+                "Adequada: combinou três moldes úteis da semana com total naturalidade. Resposta seguinte: Of course! Tap here. Here's your receipt. Have a lovely day!"
+              ],
+              [
+                "Pay card please. Receipt?",
+                "parcialmente adequada",
+                "Parcialmente adequada: a comunicação funcionou, mesmo bem curta. Use \"Can I pay by card?\" quando quiser soar mais fluido. Resposta seguinte: Sure, just tap your card. Here is your receipt!"
+              ],
+              [
+                "I don't eat meat.",
+                "inadequada",
+                "Inadequada: o atendente perguntou a forma de pagamento. Resposta seguinte: Oh, good to know, the cheese sandwich is vegetarian! Cash or card?"
+              ]
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Para perguntar o preço de vários itens (sapatos, maçãs), qual molde usar?",
+          "options": [
+            "How much are these shoes?",
+            "How much is these shoes?",
+            "How many is shoes?"
+          ],
+          "correct": 0,
+          "explanation": "No plural, troque \"is this\" por \"are these\"."
+        },
+        {
+          "question": "Você quer experimentar um casaco na loja. Como perguntar?",
+          "options": [
+            "Can I try it on?",
+            "Can I test it in?",
+            "Do I wear it?"
+          ],
+          "correct": 0,
+          "explanation": "\"Can I try it on?\" é a expressão certa para experimentar roupas."
+        },
+        {
+          "question": "Como você pede a conta no restaurante?",
+          "options": [
+            "Could we have the bill, please?",
+            "Give me the menu, please.",
+            "Can I pay the queue?"
+          ],
+          "correct": 0,
+          "explanation": "\"bill\" significa conta no restaurante; \"menu\" é cardápio."
+        },
+        {
+          "question": "O que significa \"That's all, thanks.\"?",
+          "options": [
+            "É só isso, obrigado(a).",
+            "Está muito caro, obrigado.",
+            "Quero pagar com troco."
+          ],
+          "correct": 0,
+          "explanation": "Excelente frase para encerrar um pedido no balcão."
+        }
+      ],
+      "weekendTest": {
+        "speaking": [
+          "Fale por 60 segundos sobre o tema da semana, sem ler.",
+          "Responda a três perguntas que alguém faria nessa situação.",
+          "Faça um diálogo de seis falas, alternando pergunta e resposta."
+        ],
+        "listening": "Hi! I'd like a flat white and a chicken sandwich, please. How much is that? Can I pay by card? Could I have a receipt? That's all, thanks.",
+        "criteria": [
+          "Entendi a ideia principal do áudio",
+          "Respondi sem ler",
+          "Usei os moldes da semana",
+          "Consegui manter a conversa",
+          "Fui compreendido"
+        ],
+        "bands": [
+          {
+            "min": 0,
+            "max": 3,
+            "label": "Repita os moldes principais"
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "label": "Revise os pontos difíceis"
+          },
+          {
+            "min": 8,
+            "max": 10,
+            "label": "Avance e continue reciclando"
+          }
+        ],
+        "partC": [
+          {
+            "question": "1. Complete: I'd ___ a coffee, please.",
+            "options": [
+              "like",
+              "want",
+              "likes"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "2. Complete: Does this ___ milk?",
+            "options": [
+              "contain",
+              "contains",
+              "containing"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "3. Complete: Can I ___ it on?",
+            "options": [
+              "try",
+              "tried",
+              "tries"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Contar o que aconteceu: passado simples",
+      "objective": "Contar experiências recentes e acontecimentos simples usando moldes frequentes no passado.",
+      "patterns": [
+        [
+          "Yesterday, I...",
+          "Yesterday, I went shopping."
+        ],
+        [
+          "I went to...",
+          "I went to the city centre."
+        ],
+        [
+          "I had...",
+          "I had breakfast at home."
+        ],
+        [
+          "I saw...",
+          "I saw a beautiful park."
+        ],
+        [
+          "It was...",
+          "It was cold and rainy."
+        ],
+        [
+          "I stayed...",
+          "I stayed at a hostel."
+        ]
+      ],
+      "vocab": [
+        [
+          "yesterday",
+          "ontem"
+        ],
+        [
+          "last night",
+          "ontem à noite"
+        ],
+        [
+          "last weekend",
+          "no fim de semana passado"
+        ],
+        [
+          "went",
+          "fui"
+        ],
+        [
+          "had",
+          "tive / comi"
+        ],
+        [
+          "saw",
+          "vi"
+        ],
+        [
+          "bought",
+          "comprei"
+        ],
+        [
+          "met",
+          "conheci / encontrei"
+        ],
+        [
+          "stayed",
+          "fiquei"
+        ],
+        [
+          "enjoyed",
+          "gostei / aproveitei"
+        ]
+      ],
+      "days": [
+        [
+          "Ontem",
+          "Conte três coisas que fez ontem.",
+          "Yesterday, I...",
+          "Yesterday, I went to work, had lunch and watched a film.",
+          "Complete: Yesterday, I ___ (go) to the shop.",
+          "went — O passado de \"go\" é irregular: \"went\".",
+          "Conte seu dia de ontem em cinco frases.",
+          [
+            "went",
+            "goed",
+            "go"
+          ],
+          0
+        ],
+        [
+          "Fim de semana",
+          "Fale sobre lazer e lugares visitados.",
+          "Last weekend, I...",
+          "Last weekend, I visited a friend and went to a café.",
+          "Complete: I ___ (visit) my friend.",
+          "visited — Verbo regular no passado ganha \"-ed\".",
+          "Conte o que fez no último fim de semana.",
+          [
+            "visited",
+            "visit",
+            "visiting"
+          ],
+          0
+        ],
+        [
+          "Comida e atividades no passado",
+          "Conte o que comeu e comprou.",
+          "I had... / I bought...",
+          "I had a sandwich and bought a bottle of water.",
+          "Complete: I ___ (have) breakfast at eight.",
+          "had — Passado de \"have\" para comer ou ter é \"had\".",
+          "Fale sobre uma refeição recente.",
+          [
+            "had",
+            "haved",
+            "has"
+          ],
+          0
+        ],
+        [
+          "Pessoas e encontros",
+          "Conte quem encontrou e o que viu.",
+          "I met... / I saw...",
+          "I met a new classmate and saw the city centre.",
+          "Complete: I ___ (see) my friend yesterday.",
+          "saw — Passado de \"see\" é \"saw\".",
+          "Conte uma pequena história sobre um encontro.",
+          [
+            "saw",
+            "seed",
+            "see"
+          ],
+          0
+        ],
+        [
+          "Descrever uma experiência",
+          "Descreva clima, lugar e sentimento de forma simples.",
+          "It was... / The place was...",
+          "The weather was cold, but the city was beautiful. It was a good day.",
+          "Complete: The food ___ delicious.",
+          "was — \"The food\" é singular no passado, então usamos \"was\".",
+          "Descreva uma experiência boa ou ruim em quatro frases.",
+          [
+            "was",
+            "were",
+            "is"
+          ],
+          0
+        ],
+        [
+          "Perguntar sobre o passado",
+          "Pergunte sobre o fim de semana de outra pessoa.",
+          "Did you...? / Where did you...?",
+          "Did you go out yesterday? Where did you go?",
+          "Complete: ___ you enjoy the trip?",
+          "Did — Para perguntar sobre uma ação no passado com verbo (\"enjoy\"), use \"Did\".",
+          "Crie cinco perguntas com Did you...?",
+          [
+            "Did",
+            "Do",
+            "Were"
+          ],
+          0
+        ],
+        [
+          "Revisão: história curta",
+          "Conte uma história de 60 a 90 segundos.",
+          "Yesterday / last weekend",
+          "Last Saturday, I went to the city centre. I had lunch and met a friend.",
+          "Complete: I ___ (buy) a coffee and ___ (go) home.",
+          "bought; went — Dois verbos irregulares muito úteis no dia a dia.",
+          "Grave uma história curta no passado.",
+          [
+            "bought / went",
+            "buyed / goed",
+            "bought / go"
+          ],
+          0
+        ]
+      ],
+      "pronunciationTip": "Marque a palavra de tempo logo no início (\"YESTERDAY\", \"LAST WEEKEND\") e os verbos no passado (went, had, saw, bought).",
+      "simulation": {
+        "title": "Contando sobre o fim de semana na aula de segunda",
+        "turns": [
+          {
+            "speaker": "Interlocutor",
+            "line": "Morning! Did you do anything nice last weekend?",
+            "options": [
+              [
+                "Yes! Last Saturday, I went to a beautiful park, met a friend and had lunch at a café.",
+                "adequada",
+                "Adequada: conectou três ações no passado com fluidez e vocabulário natural. Resposta seguinte: Sounds lovely! How was the weather?"
+              ],
+              [
+                "Yes, I go to park and I meet friend. We eat lunch.",
+                "parcialmente adequada",
+                "Parcialmente adequada: sua história é totalmente compreensível pelo contexto! Quando puder, troque go/meet/eat por went/met/had. Resposta seguinte: Nice! And was the weather good?"
+              ],
+              [
+                "I'm going to study tomorrow.",
+                "inadequada",
+                "Inadequada: você falou sobre amanhã em resposta a uma pergunta sobre o fim de semana passado. Resposta seguinte: Good plan for tomorrow! What about last weekend, though?"
+              ]
+            ]
+          },
+          {
+            "speaker": "Interlocutor",
+            "line": "How was the weather and did you enjoy it?",
+            "options": [
+              [
+                "It was cold and rainy, but I really enjoyed it! Where did you go?",
+                "adequada",
+                "Adequada: usou \"It was...\", \"enjoyed\" e devolveu a pergunta no passado com \"Where did you go?\". Resposta seguinte: Classic Irish weather! I stayed home and watched a film."
+              ],
+              [
+                "Weather cold, rain, good day.",
+                "parcialmente adequada",
+                "Parcialmente adequada: comunica perfeitamente o sentimento e o clima. Tente montar com \"It was cold...\". Resposta seguinte: Haha, typical Dublin! Glad it was a good day."
+              ],
+              [
+                "Yes, I have a reservation.",
+                "inadequada",
+                "Inadequada: resposta desconexa para uma pergunta sobre clima e diversão. Resposta seguinte: A reservation? Oh, maybe at the café! Glad you liked it."
+              ]
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Qual frase está corretamente no passado simples?",
+          "options": [
+            "Yesterday, I went shopping and bought a coat.",
+            "Yesterday, I go shopping and buyed a coat.",
+            "Yesterday, I going shopping."
+          ],
+          "correct": 0,
+          "explanation": "\"went\" (go) e \"bought\" (buy) são as formas de passado."
+        },
+        {
+          "question": "Como perguntar o que alguém fez ontem à noite?",
+          "options": [
+            "Where did you go last night?",
+            "Where did you went last night?",
+            "Where you go yesterday?"
+          ],
+          "correct": 0,
+          "explanation": "Quando já existe \"did\", o verbo seguinte fica na forma base (\"go\")."
+        },
+        {
+          "question": "Qual opção descreve bem um passeio?",
+          "options": [
+            "The city was beautiful and it was a good day.",
+            "The city were beautiful.",
+            "It was yesterday go."
+          ],
+          "correct": 0,
+          "explanation": "Use \"It was...\" / \"The city was...\" para descrever lugares e dias no passado."
+        },
+        {
+          "question": "O que significa \"I met a new classmate\"?",
+          "options": [
+            "Eu conheci / encontrei um novo colega de turma.",
+            "Eu comprei um caderno novo.",
+            "Eu perdi meu colega."
+          ],
+          "correct": 0,
+          "explanation": "\"met\" é o passado de \"meet\" (conhecer ou encontrar alguém)."
+        }
+      ],
+      "weekendTest": {
+        "speaking": [
+          "Fale por 60 segundos sobre o tema da semana, sem ler.",
+          "Responda a três perguntas que alguém faria nessa situação.",
+          "Faça um diálogo de seis falas, alternando pergunta e resposta."
+        ],
+        "listening": "Last Saturday, I went to the city centre. I saw a beautiful park, had lunch at a café and met a new classmate. The weather was cold, but it was a good day.",
+        "criteria": [
+          "Entendi a ideia principal do áudio",
+          "Respondi sem ler",
+          "Usei os moldes da semana",
+          "Consegui manter a conversa",
+          "Fui compreendido"
+        ],
+        "bands": [
+          {
+            "min": 0,
+            "max": 3,
+            "label": "Repita os moldes principais"
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "label": "Revise os pontos difíceis"
+          },
+          {
+            "min": 8,
+            "max": 10,
+            "label": "Avance e continue reciclando"
+          }
+        ],
+        "partC": [
+          {
+            "question": "1. Complete: Yesterday, I ___ (go) to the shop.",
+            "options": [
+              "went",
+              "goed",
+              "go"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "2. Complete: I ___ (have) breakfast at eight.",
+            "options": [
+              "had",
+              "have",
+              "haved"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "3. Complete: The food ___ delicious.",
+            "options": [
+              "was",
+              "were",
+              "did"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Moradia, transporte e resolver problemas",
+      "objective": "Falar sobre acomodação, regras da casa, deslocamento e pedir ajuda em situações comuns.",
+      "patterns": [
+        [
+          "There is... / There are...",
+          "There is a supermarket nearby."
+        ],
+        [
+          "Is there...?",
+          "Is there a bus stop near here?"
+        ],
+        [
+          "I need to...",
+          "I need to top up my Leap Card."
+        ],
+        [
+          "How can I get to...?",
+          "How can I get to the city centre?"
+        ],
+        [
+          "Could you help me with...?",
+          "Could you help me with the heating?"
+        ],
+        [
+          "It doesn't work.",
+          "The shower doesn't work."
+        ]
+      ],
+      "vocab": [
+        [
+          "rent",
+          "aluguel"
+        ],
+        [
+          "room",
+          "quarto"
+        ],
+        [
+          "shared kitchen",
+          "cozinha compartilhada"
+        ],
+        [
+          "heating",
+          "aquecimento"
+        ],
+        [
+          "shower",
+          "chuveiro"
+        ],
+        [
+          "landlord",
+          "proprietário"
+        ],
+        [
+          "bus stop",
+          "ponto de ônibus"
+        ],
+        [
+          "route",
+          "rota"
+        ],
+        [
+          "ticket",
+          "passagem"
+        ],
+        [
+          "top up",
+          "recarregar"
+        ]
+      ],
+      "days": [
+        [
+          "Descrever onde mora",
+          "Descreva seu quarto e áreas comuns.",
+          "There is... / There are...",
+          "There is a bed and a desk in my room. There are two bathrooms.",
+          "Complete: There ___ a kitchen. There ___ three bedrooms.",
+          "is; are — \"There is\" para singular e \"There are\" para plural.",
+          "Descreva sua acomodação ideal.",
+          [
+            "is / are",
+            "are / is",
+            "has / have"
+          ],
+          0
+        ],
+        [
+          "Perguntar sobre a acomodação",
+          "Pergunte sobre Wi-Fi, lavanderia e cozinha.",
+          "Is there...? / Are there...?",
+          "Is there Wi-Fi? Are there washing machines?",
+          "Complete: ___ there a supermarket nearby?",
+          "Is — Pergunta sobre um item no singular: \"Is there...?\".",
+          "Crie seis perguntas para o responsável pela acomodação.",
+          [
+            "Is",
+            "Are",
+            "Have"
+          ],
+          0
+        ],
+        [
+          "Problemas na casa",
+          "Explique que algo está quebrado ou não funciona.",
+          "The... doesn't work.",
+          "The heating doesn't work. Could someone check it, please?",
+          "Complete: The shower ___ work.",
+          "doesn't — Com \"The shower\" (singular), dizemos \"doesn't work\".",
+          "Simule uma mensagem oral relatando dois problemas.",
+          [
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          0
+        ],
+        [
+          "Ônibus e rotas",
+          "Confirme destino, parada e rota.",
+          "Does this bus go to...?",
+          "Does this bus go to the city centre? Where should I get off?",
+          "Complete: Where should I ___ off?",
+          "get — \"get off\" significa descer do ônibus/trem.",
+          "Peça orientação para chegar a três lugares.",
+          [
+            "get",
+            "go",
+            "stay"
+          ],
+          0
+        ],
+        [
+          "Transporte e cartão",
+          "Pergunte como comprar ou recarregar um cartão de transporte.",
+          "I need to top up... / Where can I buy...?",
+          "Where can I top up my travel card? Can I use contactless?",
+          "Complete: I need to ___ up my card.",
+          "top — Na Irlanda, \"top up\" é o termo usado para colocar crédito/recarga.",
+          "Explique como pretende ir da acomodação à escola.",
+          [
+            "top",
+            "up",
+            "put"
+          ],
+          0
+        ],
+        [
+          "Localização e direções",
+          "Entenda e dê instruções simples.",
+          "Turn left / turn right / go straight",
+          "Go straight, turn left at the traffic lights and the shop is on your right.",
+          "Complete: Turn ___ at the next street.",
+          "left/right — Para virar, usamos \"turn left\" ou \"turn right\".",
+          "Dê instruções para chegar a um café próximo.",
+          [
+            "left",
+            "straight",
+            "near"
+          ],
+          0
+        ],
+        [
+          "Revisão: resolver um problema",
+          "Peça ajuda com um problema na casa e pergunte como chegar à escola.",
+          "Accommodation and transport roleplay",
+          "The heating doesn't work. Also, how do I get to the school?",
+          "Complete: Is ___ a bus stop nearby?",
+          "there — \"Is there...\" pergunta se existe algo por perto.",
+          "Grave uma conversa pedindo ajuda ao anfitrião.",
+          [
+            "there",
+            "here",
+            "it"
+          ],
+          0
+        ]
+      ],
+      "pronunciationTip": "Enfatize o objeto do problema e o verbo negativo: \"The HEATING DOESN'T WORK.\" e \"TOP UP my Leap Card.\"",
+      "simulation": {
+        "title": "Falando com o anfitrião sobre a casa e o ônibus",
+        "turns": [
+          {
+            "speaker": "Interlocutor",
+            "line": "Hi! Is everything okay with your room today?",
+            "options": [
+              [
+                "Hi! Thanks for asking. Actually, the heating doesn't work. Could you help me with it, please?",
+                "adequada",
+                "Adequada: educada, direta e usa perfeitamente o molde \"doesn't work\" + \"Could you help me with...\". Resposta seguinte: Oh, I'll check the heating right away! Anything else you need?"
+              ],
+              [
+                "Heating no work in my room. Help please.",
+                "parcialmente adequada",
+                "Parcialmente adequada: o anfitrião entende imediatamente que o aquecedor não funciona. Pratique o molde \"The heating doesn't work\". Resposta seguinte: Got it, I'll look at the heating now. Need anything else?"
+              ],
+              [
+                "There is a supermarket nearby.",
+                "inadequada",
+                "Inadequada: não informou se está tudo bem nem apresentou nenhuma dúvida ou problema. Resposta seguinte: Yes, it's very convenient! Everything okay in the room?"
+              ]
+            ]
+          },
+          {
+            "speaker": "Interlocutor",
+            "line": "By the way, do you know how to get to your school tomorrow?",
+            "options": [
+              [
+                "Is there a bus stop near here? Also, I need to top up my Leap Card.",
+                "adequada",
+                "Adequada: perguntou sobre o ponto de ônibus e usou \"top up\" com precisão irlandesa. Resposta seguinte: Yes! Go straight, turn left at the traffic lights. You can top up your card at the shop there."
+              ],
+              [
+                "Where bus stop? I need put money card.",
+                "parcialmente adequada",
+                "Parcialmente adequada: compreensível! Lembre-se de \"Is there a bus stop...?\" e \"top up\". Resposta seguinte: Turn left at the lights, and the shop can top up your card!"
+              ],
+              [
+                "I bought a sandwich yesterday.",
+                "inadequada",
+                "Inadequada: fugiu totalmente do assunto sobre transporte para a escola. Resposta seguinte: Haha, nice! Well, the bus stop is just around the corner."
+              ]
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Em Dublin, você precisa colocar crédito no cartão de ônibus. Como dizer?",
+          "options": [
+            "I need to top up my Leap Card.",
+            "I need to turn left my Leap Card.",
+            "I need to rent my card."
+          ],
+          "correct": 0,
+          "explanation": "\"top up\" é o verbo exato para recarregar cartão ou celular na Irlanda."
+        },
+        {
+          "question": "Para dizer que o chuveiro não está funcionando:",
+          "options": [
+            "The shower doesn't work.",
+            "The shower don't works.",
+            "The shower no working."
+          ],
+          "correct": 0,
+          "explanation": "\"The [objeto] doesn't work.\" funciona para qualquer aparelho da casa."
+        },
+        {
+          "question": "No ônibus, como perguntar onde você deve descer?",
+          "options": [
+            "Where should I get off?",
+            "Where should I turn straight?",
+            "How much is the landlord?"
+          ],
+          "correct": 0,
+          "explanation": "\"get off\" significa descer do transporte."
+        },
+        {
+          "question": "Complete: \"___ two bathrooms in the house.\"",
+          "options": [
+            "There are",
+            "There is",
+            "Is there"
+          ],
+          "correct": 0,
+          "explanation": "Para indicar existência no plural, use \"There are\"."
+        }
+      ],
+      "weekendTest": {
+        "speaking": [
+          "Fale por 60 segundos sobre o tema da semana, sem ler.",
+          "Responda a três perguntas que alguém faria nessa situação.",
+          "Faça um diálogo de seis falas, alternando pergunta e resposta."
+        ],
+        "listening": "There is a bed and a desk in my room. The heating doesn't work. Could you help me, please? Also, is there a bus stop nearby? I need to top up my travel card.",
+        "criteria": [
+          "Entendi a ideia principal do áudio",
+          "Respondi sem ler",
+          "Usei os moldes da semana",
+          "Consegui manter a conversa",
+          "Fui compreendido"
+        ],
+        "bands": [
+          {
+            "min": 0,
+            "max": 3,
+            "label": "Repita os moldes principais"
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "label": "Revise os pontos difíceis"
+          },
+          {
+            "min": 8,
+            "max": 10,
+            "label": "Avance e continue reciclando"
+          }
+        ],
+        "partC": [
+          {
+            "question": "1. Complete: There ___ a kitchen. There ___ three bedrooms.",
+            "options": [
+              "is / are",
+              "are / is",
+              "am / are"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "2. Complete: The shower ___ work.",
+            "options": [
+              "doesn't",
+              "don't",
+              "aren't"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "3. Complete: I need to ___ up my card.",
+            "options": [
+              "top",
+              "get",
+              "turn"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Saúde, rotina prática e situações inesperadas",
+      "objective": "Explicar necessidades básicas, pedir ajuda, marcar horários e lidar com pequenos imprevistos.",
+      "patterns": [
+        [
+          "I don't feel well.",
+          "I don't feel well today."
+        ],
+        [          "I have a...",
+          "I have a headache."
+        ],
+        [
+          "I need to see...",
+          "I need to see a doctor."
+        ],
+        [
+          "Can I make an appointment?",
+          "Can I make an appointment?"
+        ],
+        [
+          "I lost my...",
+          "I lost my wallet."
+        ],
+        [
+          "Could you tell me...?",
+          "Could you tell me where the pharmacy is?"
+        ]
+      ],
+      "vocab": [
+        [
+          "headache",
+          "dor de cabeça"
+        ],
+        [
+          "stomachache",
+          "dor de estômago"
+        ],
+        [
+          "pharmacy",
+          "farmácia"
+        ],
+        [
+          "appointment",
+          "consulta / horário marcado"
+        ],
+        [
+          "emergency",
+          "emergência"
+        ],
+        [
+          "lost",
+          "perdido"
+        ],
+        [
+          "wallet",
+          "carteira"
+        ],
+        [
+          "police station",
+          "delegacia"
+        ],
+        [
+          "help",
+          "ajuda"
+        ],
+        [
+          "address",
+          "endereço"
+        ]
+      ],
+      "days": [
+        [
+          "Como estou me sentindo",
+          "Explique como está se sentindo em uma situação cotidiana.",
+          "I feel... / I don't feel...",
+          "I don't feel well. I have a headache and I need to rest.",
+          "Complete: I ___ tired today.",
+          "feel/am — Tanto \"I feel tired\" quanto \"I am tired\" funcionam perfeitamente.",
+          "Descreva três sintomas fictícios usando frases simples.",
+          [
+            "feel",
+            "lost",
+            "make"
+          ],
+          0
+        ],
+        [
+          "Farmácia",
+          "Peça orientação básica na farmácia, sem tentar diagnosticar-se.",
+          "I need something for...",
+          "I need something for a headache. Could you help me, please?",
+          "Complete: I need something ___ a cold.",
+          "for — Usamos \"something for + sintoma\" (algo para um resfriado).",
+          "Simule uma conversa curta com um farmacêutico.",
+          [
+            "for",
+            "to",
+            "by"
+          ],
+          0
+        ],
+        [
+          "Marcar horário",
+          "Peça um horário disponível.",
+          "Can I make an appointment?",
+          "I'd like to make an appointment. Is there anything available tomorrow?",
+          "Complete: Is there anything ___ tomorrow?",
+          "available — \"available\" significa disponível para consulta ou horário.",
+          "Pratique marcar e confirmar um horário.",
+          [
+            "available",
+            "lost",
+            "cheap"
+          ],
+          0
+        ],
+        [
+          "Pedir ajuda",
+          "Peça ajuda de forma clara e educada.",
+          "Could you help me? / I need help.",
+          "Excuse me, could you help me? I can't find my accommodation.",
+          "Complete: Could you ___ me, please?",
+          "help — Forma base do verbo após \"Could you\".",
+          "Crie três situações em que você precisa pedir ajuda.",
+          [
+            "help",
+            "helps",
+            "helping"
+          ],
+          0
+        ],
+        [
+          "Perder um objeto",
+          "Explique que perdeu carteira, telefone ou documento.",
+          "I lost my... / I can't find...",
+          "I lost my wallet. I think I left it on the bus.",
+          "Complete: I ___ my phone yesterday.",
+          "lost — Passado de \"lose\" (perder) é \"lost\".",
+          "Conte onde acha que perdeu um objeto.",
+          [
+            "lost",
+            "lose",
+            "losed"
+          ],
+          0
+        ],
+        [
+          "Emergência e informação essencial",
+          "Aprenda a comunicar urgência com clareza. (Em uma emergência real, use o número local apropriado.)",
+          "I need help. / Please call...",
+          "I need help. Please call emergency services. I'm at this address...",
+          "Complete: I need ___.",
+          "help — Direto e inequívoco em situações urgentes.",
+          "Pratique dizer seu endereço e pedir ajuda em voz alta.",
+          [
+            "help",
+            "helpful",
+            "helping"
+          ],
+          0
+        ],
+        [
+          "Revisão: imprevistos",
+          "Faça duas simulações: farmácia e objeto perdido.",
+          "Health and help roleplay",
+          "I have a headache and need something for it. Also, I lost my phone. Could you help me?",
+          "Qual resposta responde corretamente a: \"What's wrong? What did you lose?\"",
+          "Respostas pessoais usando I have... e I lost...",
+          "Grave dois diálogos curtos.",
+          [
+            "I have a headache and I lost my wallet.",
+            "I feel wallet and headache lost.",
+            "Yes, I do."
+          ],
+          0
+        ]
+      ],
+      "pronunciationTip": "Em imprevistos, mantenha a voz calma e enfatize o essencial: \"I LOST my WALLET\", \"I HAVE a HEADACHE\", \"I NEED HELP\".",
+      "simulation": {
+        "title": "Na farmácia e relatando um objeto perdido",
+        "turns": [
+          {
+            "speaker": "Interlocutor",
+            "line": "Hello, welcome to the pharmacy. How can I help you today?",
+            "options": [
+              [
+                "Hi, I don't feel well. I have a headache. I need something for it, please.",
+                "adequada",
+                "Adequada: explicou como se sente e pediu orientação sem tentar se autodiagnosticar. Resposta seguinte: I can help with that. Here is something for a headache. Take it with water!"
+              ],
+              [
+                "My head pain. Need medicine.",
+                "parcialmente adequada",
+                "Parcialmente adequada: o farmacêutico entende a necessidade. O molde \"I have a headache / I need something for...\" deixa tudo mais natural. Resposta seguinte: I see, a headache. Let me get something for you."
+              ],
+              [
+                "Can I pay by card for a chicken sandwich?",
+                "inadequada",
+                "Inadequada: você está numa farmácia falando de dor/saúde, não pedindo sanduíche. Resposta seguinte: We're a pharmacy! Do you need medicine or help with something?"
+              ]
+            ]
+          },
+          {
+            "speaker": "Interlocutor",
+            "line": "Everything alright? You look worried about something else.",
+            "options": [
+              [
+                "Actually, I lost my wallet. I think I left it on the bus. Could you tell me where the police station is?",
+                "adequada",
+                "Adequada: comunicou o objeto perdido, onde acha que deixou e pediu direção da delegacia. Resposta seguinte: Oh no! Go straight down this street and turn right — the police station is there."
+              ],
+              [
+                "I lose wallet bus. Where police?",
+                "parcialmente adequada",
+                "Parcialmente adequada: em uma emergência a mensagem chega! Se puder, use \"I lost my wallet\" e \"Could you tell me where...\". Resposta seguinte: The police station is right around the corner. Go straight and turn right!"
+              ],
+              [
+                "I'm staying for eight months.",
+                "inadequada",
+                "Inadequada: não explicou qual era o problema nem pediu ajuda. Resposta seguinte: Okay! Let me know if you need help with anything."
+              ]
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Qual frase pede um horário de consulta corretamente?",
+          "options": [
+            "Can I make an appointment?",
+            "Can I do a headache?",
+            "Where is my appointment lost?"
+          ],
+          "correct": 0,
+          "explanation": "Em inglês, dizemos \"make an appointment\" (marcar um horário)."
+        },
+        {
+          "question": "Na farmácia, como pedir algo para dor de estômago?",
+          "options": [
+            "I need something for a stomachache.",
+            "I lost my stomachache.",
+            "I don't eat pharmacy."
+          ],
+          "correct": 0,
+          "explanation": "\"I need something for...\" é o molde padrão de farmácia."
+        },
+        {
+          "question": "Você percebeu que sua carteira sumiu. O que dizer?",
+          "options": [
+            "I lost my wallet.",
+            "I left my appointment.",
+            "My wallet doesn't work."
+          ],
+          "correct": 0,
+          "explanation": "\"I lost my...\" comunica perda de objeto imediatamente."
+        },
+        {
+          "question": "Para perguntar onde fica a farmácia de forma educada:",
+          "options": [
+            "Could you tell me where the pharmacy is?",
+            "Where pharmacy?",
+            "Is pharmacy available?"
+          ],
+          "correct": 0,
+          "explanation": "\"Could you tell me where... is?\" é super educado e claro."
+        }
+      ],
+      "weekendTest": {
+        "speaking": [
+          "Fale por 60 segundos sobre o tema da semana, sem ler.",
+          "Responda a três perguntas que alguém faria nessa situação.",
+          "Faça um diálogo de seis falas, alternando pergunta e resposta."
+        ],
+        "listening": "Excuse me, I don't feel well. I have a headache. Could you tell me where the pharmacy is? Also, I lost my phone yesterday on the bus. Could you help me?",
+        "criteria": [
+          "Entendi a ideia principal do áudio",
+          "Respondi sem ler",
+          "Usei os moldes da semana",
+          "Consegui manter a conversa",
+          "Fui compreendido"
+        ],
+        "bands": [
+          {
+            "min": 0,
+            "max": 3,
+            "label": "Repita os moldes principais"
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "label": "Revise os pontos difíceis"
+          },
+          {
+            "min": 8,
+            "max": 10,
+            "label": "Avance e continue reciclando"
+          }
+        ],
+        "partC": [
+          {
+            "question": "1. Complete: I ___ tired today.",
+            "options": [
+              "feel",
+              "lost",
+              "make"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "2. Complete: Is there anything ___ tomorrow?",
+            "options": [
+              "available",
+              "headache",
+              "address"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "3. Complete: I ___ my phone yesterday.",
+            "options": [
+              "lost",
+              "lose",
+              "losed"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "title": "Planos, convites e preparação para o Speaking Test",
+      "objective": "Falar sobre planos, intenções, preferências, convites e responder perguntas comuns de uma entrevista oral escolar.",
+      "patterns": [
+        [
+          "I'm going to...",
+          "I'm going to study English."
+        ],
+        [
+          "I want to...",
+          "I want to improve my English."
+        ],
+        [
+          "I need to...",
+          "I need to practise every day."
+        ],
+        [
+          "Would you like to...?",
+          "Would you like to have a coffee?"
+        ],
+        [
+          "I'd love to, but...",
+          "I'd love to, but I'm busy."
+        ],
+        [
+          "I think...",
+          "I think Dublin is an interesting city."
+        ]
+      ],
+      "vocab": [
+        [
+          "plan",
+          "plano"
+        ],
+        [
+          "goal",
+          "objetivo"
+        ],
+        [
+          "course",
+          "curso"
+        ],
+        [
+          "improve",
+          "melhorar"
+        ],
+        [
+          "practise",
+          "praticar"
+        ],
+        [
+          "invite",
+          "convidar"
+        ],
+        [
+          "free",
+          "livre / disponível"
+        ],
+        [
+          "busy",
+          "ocupado"
+        ],
+        [
+          "because",
+          "porque"
+        ],
+        [
+          "maybe",
+          "talvez"
+        ]
+      ],
+      "days": [
+        [
+          "Planos próximos",
+          "Explique o que fará nos próximos dias ou semanas.",
+          "I'm going to...",
+          "I'm going to travel to Ireland. I'm going to study English in Dublin.",
+          "Complete: I'm going ___ study.",
+          "to — Futuro planejado: \"I'm going to + verbo\".",
+          "Fale por um minuto sobre seus planos para a próxima semana.",
+          [
+            "to",
+            "for",
+            "in"
+          ],
+          0
+        ],
+        [
+          "Objetivos e necessidades",
+          "Explique por que está estudando inglês.",
+          "I want to... / I need to...",
+          "I want to speak English more confidently. I need to practise listening.",
+          "Complete: I want ___ improve my English.",
+          "to — \"want to\" e \"need to\" ligam-se sempre com \"to\" antes do verbo.",
+          "Diga cinco objetivos usando I want to...",
+          [
+            "to",
+            "for",
+            "at"
+          ],
+          0
+        ],
+        [
+          "Convites e respostas",
+          "Convide um colega para café e responda a convites.",
+          "Would you like to...?",
+          "Would you like to get a coffee? I'd love to. / Sorry, I'm busy today.",
+          "Complete: Would you like ___ join us?",
+          "to — Convite educado: \"Would you like to + verbo?\".",
+          "Faça três convites e pratique aceitar ou recusar educadamente.",
+          [
+            "to",
+            "for",
+            "in"
+          ],
+          0
+        ],
+        [
+          "Preferências e opiniões simples",
+          "Dê opiniões sobre comida, clima, lazer e estudo.",
+          "I prefer... / I think...",
+          "I prefer tea to coffee. I think learning English is important.",
+          "Complete: I ___ Dublin is beautiful.",
+          "think — \"I think...\" expressa sua opinião de forma simples.",
+          "Dê quatro opiniões usando I think...",
+          [
+            "think",
+            "thinking",
+            "thinks"
+          ],
+          0
+        ],
+        [
+          "Speaking Test: apresentação",
+          "Responda perguntas pessoais com frases conectadas.",
+          "Tell me about yourself.",
+          "I'm from Brazil. I'm a student. In my free time, I like walking. I'm learning English because I want to travel.",
+          "Complete: I'm learning English ___ I want to travel.",
+          "because — Explica o motivo da sua resposta.",
+          "Grave uma apresentação de 90 segundos.",
+          [
+            "because",
+            "why",
+            "but"
+          ],
+          0
+        ],
+        [
+          "Speaking Test: rotina e passado",
+          "Alterne presente e passado em respostas curtas.",
+          "What do you do every day? / What did you do yesterday?",
+          "I usually study at night. Yesterday, I studied for one hour.",
+          "Complete: Yesterday, I ___ (go) to class.",
+          "went — Atenção à troca de tempo: \"every day\" (presente) vs. \"yesterday\" (passado).",
+          "Responda em áudio a seis perguntas misturando presente e passado.",
+          [
+            "went",
+            "go",
+            "going"
+          ],
+          0
+        ],
+        [
+          "Simulação final",
+          "Simule uma conversa com professor ou colega, sem ler respostas prontas.",
+          "Full everyday-life speaking test",
+          "I'm from Brazil and I'm here to study English. Every day I study in the morning. Yesterday I visited a museum, and next weekend I'm going to explore Dublin.",
+          "Qual resposta combina bem com: \"Why are you studying English? What are your plans?\"",
+          "Respostas pessoais; priorize clareza e frases completas.",
+          "Grave uma conversa de 3 minutos e compare com sua primeira gravação.",
+          [
+            "Because I want to improve my English, and I'm going to explore Dublin.",
+            "Study yes, Dublin maybe good.",
+            "I studying English for plan."
+          ],
+          0
+        ]
+      ],
+      "pronunciationTip": "Conecte suas ideias com ritmo constante. Destaque os motivos (\"because\"), os planos (\"going to\") e os convites (\"Would you like to...?\").",
+      "simulation": {
+        "title": "Entrevista oral final (Speaking Test na escola em Dublin)",
+        "turns": [
+          {
+            "speaker": "Interlocutor",
+            "line": "Welcome! Why are you studying English and what are your plans in Dublin?",
+            "options": [
+              [
+                "I want to improve my English because it's important for my goals. I'm going to study, meet new people and explore the city.",
+                "adequada",
+                "Adequada: conectou motivo (\"because\") e plano futuro (\"I'm going to...\") com clareza total. Resposta seguinte: Great answer! Tell me: what do you usually do every day, and what did you do yesterday?"
+              ],
+              [
+                "I study English for improve. Next week, explore Dublin.",
+                "parcialmente adequada",
+                "Parcialmente adequada: sua ideia foi clara e compreensível. Para um nível A2 ainda melhor, use \"I want to improve\" e \"I'm going to explore\". Resposta seguinte: Nice plan! And how about your routine vs. yesterday?"
+              ],
+              [
+                "Could you repeat? The shower doesn't work.",
+                "inadequada",
+                "Inadequada: misturou problema de moradia com a pergunta da entrevista oral. Resposta seguinte: Haha, sorry about the shower! Let's talk about your daily routine and yesterday."
+              ]
+            ]
+          },
+          {
+            "speaker": "Interlocutor",
+            "line": "What do you usually do every day, and what did you do yesterday? Also, would you like to join our school coffee club tomorrow?",
+            "options": [
+              [
+                "Every day I study and walk. Yesterday, I went to class and had lunch with a friend. And yes, I'd love to join!",
+                "adequada",
+                "Adequada: alternou presente e passado perfeitamente e aceitou o convite de forma educada. Resposta seguinte: Excellent! You are completely ready for your classes in Dublin!"
+              ],
+              [
+                "Every day study, yesterday go to class. Coffee yes!",
+                "parcialmente adequada",
+                "Parcialmente adequada: a mensagem passou! Lembre de usar \"went\" para ontem e \"I'd love to\" para aceitar convites. Resposta seguinte: See you at the coffee club tomorrow!"
+              ],
+              [
+                "I'd love to, but I'm from Brazil.",
+                "inadequada",
+                "Inadequada: \"I'd love to, but...\" pede um motivo para recusar (como \"I'm busy\"), e você não respondeu sobre rotina/ontem. Resposta seguinte: Oh, maybe next time then! Remember to share your routine too."
+              ]
+            ]
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Para convidar alguém para tomar um café de forma educada:",
+          "options": [
+            "Would you like to have a coffee?",
+            "Do you want coffee yes?",
+            "You like to coffee?"
+          ],
+          "correct": 0,
+          "explanation": "\"Would you like to...?\" é o molde educado de convite."
+        },
+        {
+          "question": "Você quer aceitar, mas não pode ir hoje. Como recusar com elegância?",
+          "options": [
+            "I'd love to, but I'm busy today.",
+            "No, I don't want.",
+            "I'm going to busy."
+          ],
+          "correct": 0,
+          "explanation": "\"I'd love to, but...\" agradece o convite antes de explicar que está ocupado."
+        },
+        {
+          "question": "Qual frase expressa um plano futuro corretamente?",
+          "options": [
+            "I'm going to practise every day.",
+            "I'm going practise every day.",
+            "I going to practise."
+          ],
+          "correct": 0,
+          "explanation": "O molde completo é \"I'm going to + verbo\"."
+        },
+        {
+          "question": "Como alternar presente e passado em uma resposta de entrevista?",
+          "options": [
+            "I usually study at night. Yesterday, I studied for one hour.",
+            "I usually studied at night. Yesterday, I study.",
+            "I study yesterday."
+          ],
+          "correct": 0,
+          "explanation": "\"usually\" marca rotina (presente) e \"yesterday\" marca passado (-ed/irregular)."
+        }
+      ],
+      "weekendTest": {
+        "speaking": [
+          "Fale por 60 segundos sobre o tema da semana, sem ler.",
+          "Responda a três perguntas que alguém faria nessa situação.",
+          "Faça um diálogo de seis falas, alternando pergunta e resposta."
+        ],
+        "listening": "I'm from Brazil and I'm learning English because I want to improve. Every day I study at night, and yesterday I went to class. I think Dublin is an interesting city. Would you like to get a coffee later?",
+        "criteria": [
+          "Entendi a ideia principal do áudio",
+          "Respondi sem ler",
+          "Usei os moldes da semana",
+          "Consegui manter a conversa",
+          "Fui compreendido"
+        ],
+        "bands": [
+          {
+            "min": 0,
+            "max": 3,
+            "label": "Repita os moldes principais"
+          },
+          {
+            "min": 4,
+            "max": 7,
+            "label": "Revise os pontos difíceis"
+          },
+          {
+            "min": 8,
+            "max": 10,
+            "label": "Avance e continue reciclando"
+          }
+        ],
+        "partC": [
+          {
+            "question": "1. Complete: I'm going ___ study.",
+            "options": [
+              "to",
+              "for",
+              "at"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "2. Complete: Would you like ___ join us?",
+            "options": [
+              "to",
+              "for",
+              "by"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "3. Complete: I'm learning English ___ I want to travel.",
+            "options": [
+              "because",
+              "why",
+              "but"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    }
+  ],
+  "extras": {
+    "survival": [
+      [
+        "Sorry, could you repeat that, please?",
+        "Desculpe, poderia repetir?"
+      ],
+      [
+        "Could you speak more slowly, please?",
+        "Poderia falar mais devagar?"
+      ],
+      [
+        "I don't understand.",
+        "Eu não entendo."
+      ],
+      [
+        "What does this mean?",
+        "O que isso significa?"
+      ],
+      [
+        "How do you spell that?",
+        "Como se soletra isso?"
+      ],
+      [
+        "Could you help me, please?",
+        "Poderia me ajudar?"
+      ],
+      [
+        "I'm looking for this address.",
+        "Estou procurando este endereço."
+      ],
+      [
+        "Is this the right bus?",
+        "Este é o ônibus certo?"
+      ],
+      [
+        "Can I pay by card?",
+        "Posso pagar com cartão?"
+      ],
+      [
+        "Could I have a receipt, please?",
+        "Poderia me dar um recibo?"
+      ],
+      [
+        "I have a reservation under...",
+        "Tenho uma reserva em nome de..."
+      ],
+      [
+        "I'm here to study English.",
+        "Estou aqui para estudar inglês."
+      ],
+      [
+        "I need to make an appointment.",
+        "Preciso marcar um horário."
+      ],
+      [
+        "I don't feel well.",
+        "Não estou me sentindo bem."
+      ],
+      [
+        "Could you show me on the map?",
+        "Poderia me mostrar no mapa?"
+      ]
+    ],
+    "speaking": [
+      [
+        "Tell me about yourself.",
+        "My name is Camila. I'm from Brazil and I live in Brasília. I'm learning English because I want to study in Ireland."
+      ],
+      [
+        "What do you do?",
+        "I'm a student. / I work in an office."
+      ],
+      [
+        "Why are you visiting Ireland?",
+        "I'm here to study English. My course is in Dublin."
+      ],
+      [
+        "Where are you staying?",
+        "I'm staying at a student accommodation in Dublin."
+      ],
+      [
+        "What are your plans?",
+        "I'm going to study English, meet new people and explore Dublin."
+      ],
+      [
+        "What did you do yesterday?",
+        "Yesterday, I worked, had dinner and studied English."
+      ]
+    ],
+    "review": [
+      "Volte ao molde, não à explicação longa da regra.",
+      "Diminua a frase: fale primeiro uma versão curta e clara.",
+      "Repita a mesma estrutura trocando apenas uma informação por vez.",
+      "Grave novamente e compare com o áudio anterior.",
+      "Ao corrigir uma gravação, foque em no máximo três pontos prioritários."
+    ],
+    "officialNote": "As frases de aeroporto e imigração são modelos de prática de inglês, não orientação migratória. Responda sempre com informações verdadeiras e coerentes com seus documentos, curso, hospedagem e plano de viagem."
+  }
+};
