@@ -40,7 +40,7 @@ jobs:
             ];
             const ref = context.eventName === 'pull_request'
               ? context.payload.pull_request.head.ref
-              : context.ref.replace(/^refs\\/heads\\//, '');
+              : context.ref.replace(/^refs\/heads\//, '');
 
             for (const file of files) {
               const response = await github.rest.repos.getContent({
@@ -53,7 +53,7 @@ jobs:
                 throw new Error('Expected a file at ' + file);
               }
               fs.mkdirSync(path.dirname(file), { recursive: true });
-              const encoded = response.data.content.replace(/\\s+/g, '');
+              const encoded = response.data.content.replace(/\s+/g, '');
               fs.writeFileSync(file, Buffer.from(encoded, 'base64'));
               core.info('Retrieved ' + file + ' from ' + ref);
             }
