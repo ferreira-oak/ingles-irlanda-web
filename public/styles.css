@@ -25,3 +25,5 @@ body{background:var(--cream)}.topbar{background:#fffdf9}.sidebar{background:#f4e
 @media(max-width:760px){.day-progress-head{align-items:flex-start;flex-direction:column}.homework-timer{align-items:flex-start;flex-direction:column}}
 
 .week-link:disabled{opacity:.45;cursor:not-allowed}.week-completion{font-size:12px;font-weight:750;color:var(--green);background:var(--green2);padding:8px 12px;border-radius:99px;white-space:nowrap}
+/* Recursos pedagógicos consolidados v2 */
+.day-exercise-options{display:grid;gap:8px;margin:12px 0}.listening-transcript{margin-top:12px;padding:12px 14px;background:var(--surface-container-low,#f0eae0);border-radius:10px}.listening-transcript summary{cursor:pointer;font-weight:700}.listening-transcript p{margin:10px 0 0;white-space:pre-line}.day-exercise-options .quiz-option,.quiz-question .quiz-option{width:100%;text-align:left}.quiz-option.correct{border-color:#2b8a55;background:#e1f3e7}.quiz-option.wrong{border-color:#bd5148;background:#fae7e5}.quiz-feedback{margin-top:8px;min-height:1.4em;font-size:.92rem}
