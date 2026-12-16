@@ -38,7 +38,9 @@
   let simTurn = 0;
   let toastTimer = null;
   let activeTimerInterval = null;
+  let activeTimerDuration = 600;
   let activeTimerLeft = 600;
+  let timerLastRecordedElapsed = 0;
 
   function escapeHtml(s) {
     return String(s ?? "").replace(/[&<>"']/g, c => ({
@@ -377,49 +379,32 @@
     toast(progress.settings.sequentialDays ? "Dias bloqueados até concluir a aula anterior." : "Todos os dias foram liberados.");
   }
 
-  function stopHomeworkTimer(reset = false) {
-    if (activeTimerInterval) {
-      clearInterval(activeTimerInterval);
-      activeTimerInterval = null;
-    }
-    if (reset) activeTimerLeft = 600;
-    const d = $("#homeworkTimer");
-    if (d) d.textContent = formatTimer(activeTimerLeft);
-    const b = $("#timerStart");
-    if (b) b.textContent = "Iniciar";
+  function recordTimerStudySegment() {
+    const elapsed=Math.max(0,activeTimerDuration-activeTimerLeft),additional=elapsed-timerLastRecordedElapsed;
+    if(additional<1)return;
+    LearningCore.recordStudySession(progress,{weekId:activeWeek,dayIndex:activeDay,seconds:additional,type:"homework"});
+    timerLastRecordedElapsed=elapsed;persist();
   }
+  function stopHomeworkTimer(reset=false){
+    if(activeTimerInterval){clearInterval(activeTimerInterval);activeTimerInterval=null;}
+    recordTimerStudySegment();
+    if(reset){activeTimerLeft=activeTimerDuration;timerLastRecordedElapsed=0;}
+    const d=$("#homeworkTimer");if(d)d.textContent=formatTimer(activeTimerLeft);
+    const b=$("#timerStart");if(b)b.textContent="Iniciar";
+  }
+  function formatTimer(seconds){const m=Math.floor(seconds/60),s=seconds%60;return `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;}
+  function startHomeworkTimer(){
+    if(activeTimerInterval)return;
+    if(activeTimerLeft<=0){activeTimerLeft=activeTimerDuration;timerLastRecordedElapsed=0;}
+    const b=$("#timerStart");if(b)b.textContent="Pausar";
+    activeTimerInterval=setInterval(()=>{
+      if(activeTimerLeft>0)activeTimerLeft--;
+      const d=$("#homeworkTimer");if(d)d.textContent=formatTimer(activeTimerLeft);
+      if(activeTimerLeft<=0){clearInterval(activeTimerInterval);activeTimerInterval=null;recordTimerStudySegment();if(b)b.textContent="Concluído";toast("Tempo do dever de casa concluído.");}
+    },1000);
+  }
+  function pauseHomeworkTimer(){if(activeTimerInterval){clearInterval(activeTimerInterval);activeTimerInterval=null;recordTimerStudySegment();const b=$("#timerStart");if(b)b.textContent="Continuar";}}
 
-  function formatTimer(seconds) {
-    const m = Math.floor(seconds / 60);
-    const s = seconds % 60;
-    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-  }
-
-  function startHomeworkTimer() {
-    if (activeTimerInterval) return;
-    const b = $("#timerStart");
-    if (b) b.textContent = "Pausar";
-    activeTimerInterval = setInterval(() => {
-      if (activeTimerLeft > 0) activeTimerLeft--;
-      const d = $("#homeworkTimer");
-      if (d) d.textContent = formatTimer(activeTimerLeft);
-      if (activeTimerLeft <= 0) {
-        clearInterval(activeTimerInterval);
-        activeTimerInterval = null;
-        if (b) b.textContent = "Concluído";
-        toast("Tempo do dever de casa concluído.");
-      }
-    }, 1000);
-  }
-
-  function pauseHomeworkTimer() {
-    if (activeTimerInterval) {
-      clearInterval(activeTimerInterval);
-      activeTimerInterval = null;
-      const b = $("#timerStart");
-      if (b) b.textContent = "Continuar";
-    }
-  }
 
   function renderNav() {
     const nav = $("#weekNav");
@@ -457,6 +442,12 @@
     const known = (progress.flashcards?.known || []).length;
     const review = (progress.flashcards?.review || []).length;
     const tests = Object.keys(progress.tests || {}).length;
+    const studyStats = LearningCore.getStudyStats(progress);
+    const hours = Math.floor(studyStats.totalMinutes / 60);
+    const remainder = studyStats.totalMinutes % 60;
+    const studyLabel = hours ? `${hours}h ${remainder}min` : `${studyStats.totalMinutes} min`;
+    if ($("#metricStudyTime")) $("#metricStudyTime").textContent = studyLabel;
+    if ($("#studySessionsCount")) $("#studySessionsCount").textContent = `${studyStats.sessions} sessões cronometradas`;
 
     if ($("#heroWeeks")) $("#heroWeeks").textContent = `${done}/${weeks.length || 8}`;
     if ($("#heroQuiz")) $("#heroQuiz").textContent = `${pct}%`;
@@ -606,6 +597,13 @@
     const savedVars = getDayVariations(w.id, activeDay);
     const checks = getDayChecks(w.id, activeDay);
     const checkedCount = checks.filter(Boolean).length;
+    const savedMinutes = Number(progress.settings?.homeworkMinutes);
+    const homeworkMinutes = LearningCore.HOMEWORK_MINUTES.includes(savedMinutes) ? savedMinutes : 10;
+    if (!activeTimerInterval && activeTimerDuration !== homeworkMinutes * 60) {
+      activeTimerDuration = homeworkMinutes * 60;
+      activeTimerLeft = activeTimerDuration;
+      timerLastRecordedElapsed = 0;
+    }
 
     return `
       <div class="lesson-layout">
@@ -661,9 +659,13 @@
           </div>
 
           <div class="step">
-            <h4>5. Dever de casa · 10 min</h4>
+            <h4 id="homeworkHeading">5. Dever de casa · ${homeworkMinutes} min</h4>
             <div class="homework">${escapeHtml(homework)}</div>
             <div class="homework-timer">
+              <label class="sr-only" for="timerDuration">Duração do dever de casa</label>
+              <select id="timerDuration" aria-label="Duração do dever de casa">
+                ${[10, 15, 30, 60].map(minutes => `<option value="${minutes}" ${minutes === homeworkMinutes ? "selected" : ""}>${minutes} min</option>`).join("")}
+              </select>
               <span id="homeworkTimer">${formatTimer(activeTimerLeft)}</span>
               <div>
                 <button class="btn btn-primary btn-small" id="timerStart" type="button">Iniciar</button>
@@ -711,6 +713,22 @@
   }
 
   function bindLesson(w, day) {
+    $("#timerDuration")?.addEventListener("change", event => {
+      const minutes = Number(event.target.value);
+      if (!LearningCore.HOMEWORK_MINUTES.includes(minutes)) return;
+      stopHomeworkTimer(true);
+      progress.settings = progress.settings || {};
+      progress.settings.homeworkMinutes = minutes;
+      activeTimerDuration = minutes * 60;
+      activeTimerLeft = activeTimerDuration;
+      timerLastRecordedElapsed = 0;
+      const timer = $("#homeworkTimer");
+      if (timer) timer.textContent = formatTimer(activeTimerLeft);
+      const heading = $("#homeworkHeading");
+      if (heading) heading.textContent = `5. Dever de casa · ${minutes} min`;
+      persist();
+    });
+
     document.querySelectorAll("[data-variation]").forEach(input => {
       input.addEventListener("input", () => {
         const idx = Number(input.dataset.variation);
