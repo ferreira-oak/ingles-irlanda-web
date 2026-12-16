@@ -79,8 +79,8 @@ window.CURRICULUM = {
           "Apresentação pessoal",
           "Cumprimente alguém e diga nome, idade, nacionalidade e cidade.",
           "I am... / My name is...",
-          "Hello. My name is Ana. I'm 28 years old. I'm Brazilian. I live in Recife.",
-          "Complete: My name ___ Ana. I ___ Brazilian. I ___ in Brazil.",
+          "Hello. My name is Jeferson. I'm 31 years old. I'm Brazilian. I live in Brasília.",
+          "Complete: My name ___ Jeferson. I ___ Brazilian. I ___ in Brazil.",
           "is; am; live — Use \"is\" com \"My name\", \"am\" com \"I\", e \"live\" para dizer onde mora.",
           "Grave uma apresentação de 30 segundos sem ler.",
           [
@@ -109,8 +109,8 @@ window.CURRICULUM = {
           "Profissão e estudos",
           "Explique sua profissão ou curso sem entrar em detalhes técnicos.",
           "I work as... / I study...",
-          "I work as a receptionist. I study English because I want to communicate better.",
-          "Complete: I work ___ a receptionist. I study English ___ I want to travel.",
+          "I work as a L2 support analyst. I study English because I want to communicate better.",
+          "Complete: I work ___ a L2 support analyst. I study English ___ I want to travel.",
           "as; because — \"work as + profissão\" e \"because\" para dar o motivo.",
           "Descreva seu trabalho ou estudos em quatro frases simples.",
           [
@@ -124,8 +124,8 @@ window.CURRICULUM = {
           "Rotina diária",
           "Conte sua rotina de manhã, tarde e noite.",
           "I usually... / Every day, I...",
-          "I usually wake up at seven. I have breakfast and go to work.",
-          "Complete: Every day, I ___ breakfast. I usually ___ at seven.",
+          "I usually wake up at six. I have breakfast and go to work.",
+          "Complete: Every day, I ___ breakfast. I usually ___ at six.",
           "have; wake up — Em inglês dizemos \"have breakfast\" (tomar café da manhã).",
           "Descreva seu dia usando first, then e after that.",
           [
@@ -169,7 +169,7 @@ window.CURRICULUM = {
           "Revisão e mini conversa",
           "Faça uma conversa de um minuto sobre você.",
           "Tell me about yourself.",
-          "Hi, I'm Lucas. I'm from Brazil and I live in Curitiba. I'm a student. In my free time, I like walking and music.",
+          "Hi, I'm Jeferson. I'm from Brazil and I live in Brasília. I'm a student. In my free time, I like walking and music.",
           "Qual resposta está mais completa para: \"Where are you from? What do you like?\"",
           "Respostas pessoais; use I'm from..., I work as..., I like... para soar natural e claro.",
           "Faça uma gravação de 60 segundos. Ouça e anote até três pontos a melhorar.",
@@ -233,9 +233,9 @@ window.CURRICULUM = {
         {
           "question": "Como você diz naturalmente sua cidade atual usando o molde da Semana 1?",
           "options": [
-            "I live in Recife.",
-            "I living Recife.",
-            "My live is Recife."
+            "I live in Brasília.",
+            "I living Brasília.",
+            "My live is Brasília."
           ],
           "correct": 0,
           "explanation": "O molde correto é \"I live in + cidade\"."
@@ -243,9 +243,9 @@ window.CURRICULUM = {
         {
           "question": "Qual frase apresenta sua profissão ou ocupação de forma simples e natural?",
           "options": [
-            "I work as a receptionist.",
-            "I work like receptionist.",
-            "I job is receptionist."
+            "I work as a L2 support analyst.",
+            "I work like L2 support analyst.",
+            "I job is L2 support analyst."
           ],
           "correct": 0,
           "explanation": "Use \"I work as a/an + profissão\" ou \"I am a student\"."
@@ -277,7 +277,7 @@ window.CURRICULUM = {
           "Responda a três perguntas que alguém faria nessa situação.",
           "Faça um diálogo de seis falas, alternando pergunta e resposta."
         ],
-        "listening": "Hi, I'm Camila. I'm from Brazil and I live in Salvador. I'm a student. Every day, I wake up at seven and study English. In my free time, I like walking and watching films.",
+        "listening": "Hi, I'm Jeferson. I'm from Brazil and I live in Salvador. I'm a student. Every day, I wake up at seven and study English. In my free time, I like walking and watching films.",
         "criteria": [
           "Entendi a ideia principal do áudio",
           "Respondi sem ler",
@@ -304,7 +304,7 @@ window.CURRICULUM = {
         ],
         "partC": [
           {
-            "question": "1. My name ___ Ana. I ___ Brazilian. I ___ in Brazil.",
+            "question": "1. My name ___ Jeferson. I ___ Brazilian. I ___ in Brazil.",
             "options": [
               "is / am / live",
               "am / is / lives",
@@ -313,7 +313,7 @@ window.CURRICULUM = {
             "correct": 0
           },
           {
-            "question": "2. I work ___ a receptionist. I study English ___ I want to travel.",
+            "question": "2. I work ___ a L2 support analyst. I study English ___ I want to travel.",
             "options": [
               "as / because",
               "like / for",
@@ -485,7 +485,7 @@ window.CURRICULUM = {
           "Soletrar e confirmar informações",
           "Confirme nome, endereço ou reserva.",
           "How do you spell...? / Is that...?",
-          "How do you spell your surname? Is that J-E-F-F-E-R-S-O-N?",
+          "How do you spell your surname? Is that F-E-R-R-E-I-R-A?",
           "Complete: How ___ you spell that?",
           "do — Para perguntar \"Como se soletra?\", diga \"How do you spell that?\".",
           "Soletre seu nome e sobrenome em voz alta.",
@@ -816,8 +816,8 @@ window.CURRICULUM = {
           "Check-in no hostel",
           "Faça check-in e pergunte sobre regras básicas.",
           "I have a booking under... / What time is...?",
-          "I have a booking under Jefferson Ferreira. What time is check-out?",
-          "Complete: I have a booking ___ Jefferson.",
+          "I have a booking under Jeferson Ferreira. What time is check-out?",
+          "Complete: I have a booking ___ Jeferson.",
           "under — Em reservas, dizemos \"under + nome\" (em nome de).",
           "Simule um check-in com quatro perguntas.",
           [
@@ -939,7 +939,7 @@ window.CURRICULUM = {
           "Responda a três perguntas que alguém faria nessa situação.",
           "Faça um diálogo de seis falas, alternando pergunta e resposta."
         ],
-        "listening": "Excuse me, how do I get to the city centre? Does this bus go to O'Connell Street? Yes, it does. Also, I'm here to study English and I have a reservation under Jefferson.",
+        "listening": "Excuse me, how do I get to the city centre? Does this bus go to O'Connell Street? Yes, it does. Also, I'm here to study English and I have a reservation under Jeferson.",
         "criteria": [
           "Entendi a ideia principal do áudio",
           "Respondi sem ler",
