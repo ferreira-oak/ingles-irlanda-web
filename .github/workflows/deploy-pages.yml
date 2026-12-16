@@ -40,7 +40,7 @@ jobs:
                 throw new Error('Expected a file at ' + file);
               }
               const name = path.basename(file);
-              fs.writeFileSync(path.join('site', name), Buffer.from(response.data.content.replace(/\\s/g, ''), 'base64'));
+              fs.writeFileSync(path.join('site', name), Buffer.from(response.data.content.split(String.fromCharCode(10)).join('').split(String.fromCharCode(13)).join('').split(' ').join(''), 'base64'));
               core.info('Published source: ' + file);
             }
             fs.writeFileSync('site/.nojekyll', '');
