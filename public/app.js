@@ -117,8 +117,7 @@ function speak(text){
 function dayKey(weekId,dayIndex){return `${weekId}:${dayIndex}`;}
 function getDayChecks(weekId,dayIndex){return progress.dayChecks?.[dayKey(weekId,dayIndex)]||[false,false,false,false,false];}
 function isDayComplete(weekId,dayIndex){return getDayChecks(weekId,dayIndex).filter(Boolean).length>=3;}
-function isDayUnlocked(weekId,dayIndex){return !progress.settings?.sequentialDays||dayIndex===0||isDayComplete(weekId,dayIndex-1);}
-function isWeekComplete(weekId){const days=Array.from({length:7},(_,i)=>isDayComplete(weekId,i)).filter(Boolean).length;const test=progress.tests?.[weekId];return days>=5||(test&&Number(test.total)>=4);}
+function isDayUnlocked(weekId,dayIndex){return !progress.settings?.sequentialDays||dayIndex===0||isDayComplete(weekId,dayIndex-1);}function isWeekComplete(weekId){const days=Array.from({length:7},(_,i)=>isDayComplete(weekId,i)).filter(Boolean).length;const test=progress.tests?.[weekId];return days>=5||(test&&Number(test.total)>=4);}
 function isWeekUnlocked(weekId){return !progress.settings?.sequentialDays||weekId===1||isWeekComplete(weekId-1);}
 function updateDayModeButton(){const b=$("#dayModeToggle");if(b){const on=progress.settings?.sequentialDays!==false;b.textContent=`Progressão sequencial: ${on?"ligada":"desligada"}`;b.setAttribute("aria-pressed",String(on));}}
 function toggleDayMode(){progress.settings=progress.settings||{};progress.settings.sequentialDays=progress.settings.sequentialDays===false;persist();renderWeek();updateDayModeButton();toast(progress.settings.sequentialDays?"Dias bloqueados até concluir a aula anterior.":"Todos os dias foram liberados.");}
