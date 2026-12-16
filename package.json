@@ -1,0 +1,12 @@
+{
+  "name": "ingles-irlanda-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Plataforma interativa de inglês prático para a Irlanda",
+  "scripts": {
+    "validate": "node scripts/validate-project.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
