@@ -447,7 +447,7 @@
     const remainder = studyStats.totalMinutes % 60;
     const studyLabel = hours ? `${hours}h ${remainder}min` : `${studyStats.totalMinutes} min`;
     if ($("#metricStudyTime")) $("#metricStudyTime").textContent = studyLabel;
-    if ($("#studySessionsCount")) $("#studySessionsCount").textContent = `${studyStats.sessions} sessões registradas`;
+    if ($("#studySessionsCount")) $("#studySessionsCount").textContent = `${studyStats.sessions} sessões cronometradas`;
 
     if ($("#heroWeeks")) $("#heroWeeks").textContent = `${done}/${weeks.length || 8}`;
     if ($("#heroQuiz")) $("#heroQuiz").textContent = `${pct}%`;
