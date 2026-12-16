@@ -19,14 +19,50 @@ jobs:
     name: Validate and build
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Download project files through the GitHub API
+        uses: actions/github-script@v7
         with:
-          ref: ${{ github.event.pull_request.head.ref || github.ref }}
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const files = [
+              'package.json',
+              'public/index.html',
+              'public/styles.css',
+              'public/app.js',
+              'public/core.js',
+              'public/weeks.js',
+              'public/supabase-config.js',
+              'scripts/validate-project.js',
+              'tests/core.test.js',
+              'tests/curriculum.test.js',
+              'tests/app-contract.test.js'
+            ];
+            const ref = context.eventName === 'pull_request'
+              ? context.payload.pull_request.head.ref
+              : context.ref.replace(/^refs\\/heads\\//, '');
+
+            for (const file of files) {
+              const response = await github.rest.repos.getContent({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                path: file,
+                ref
+              });
+              if (Array.isArray(response.data) || response.data.type !== 'file') {
+                throw new Error('Expected a file at ' + file);
+              }
+              fs.mkdirSync(path.dirname(file), { recursive: true });
+              const encoded = response.data.content.replace(/\\s+/g, '');
+              fs.writeFileSync(file, Buffer.from(encoded, 'base64'));
+              core.info('Retrieved ' + file + ' from ' + ref);
+            }
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
       - name: Check JavaScript syntax
         run: |
           node --check public/app.js
@@ -34,10 +70,13 @@ jobs:
           node --check public/weeks.js
           node --check public/supabase-config.js
           node --check scripts/validate-project.js
+
       - name: Validate curriculum and static assets
-        run: node scripts/validate-project.js
+        run: npm run validate
+
       - name: Run regression tests
         run: npm test
+
       - name: Assemble GitHub Pages site
         run: |
           rm -rf site
@@ -48,11 +87,16 @@ jobs:
           test -s site/app.js
           test -s site/core.js
           test -s site/weeks.js
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: ./site
           include-hidden-files: true
+
   deploy:
     name: Deploy to GitHub Pages
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
