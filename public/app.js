@@ -127,19 +127,27 @@
   }
 
   async function saveCloudProgress() {
-    if (!supabaseClient || !currentUser || !syncReady) return;
+    if (!supabaseClient || !currentUser || !syncReady) return false;
+    const userId = currentUser.id;
     const snapshot = JSON.parse(JSON.stringify(progress));
-    const { error } = await supabaseClient
-      .from("learning_progress")
-      .upsert(
-        { user_id: currentUser.id, progress: snapshot, updated_at: new Date().toISOString() },
-        { onConflict: "user_id" }
-      );
-    if (error) {
-      if ($("#saveStatus")) $("#saveStatus").textContent = "Salvo localmente · falha na nuvem";
-      console.error("Supabase sync:", error.message);
-    } else if ($("#saveStatus")) {
-      $("#saveStatus").textContent = "Sincronizado com sua conta";
+    try {
+      const { error } = await supabaseClient
+        .from("learning_progress")
+        .upsert(
+          { user_id: userId, progress: snapshot, updated_at: new Date().toISOString() },
+          { onConflict: "user_id" }
+        );
+      if (error) throw error;
+      if (currentUser?.id === userId && $("#saveStatus")) {
+        $("#saveStatus").textContent = "Sincronizado com sua conta";
+      }
+      return true;
+    } catch (error) {
+      console.error("Supabase sync:", error);
+      if (currentUser?.id === userId && $("#saveStatus")) {
+        $("#saveStatus").textContent = "Falha na nuvem · confira tabela e permissões RLS";
+      }
+      return false;
     }
   }
 
