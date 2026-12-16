@@ -1,5 +1,4 @@
-/* Base pedagógica consolidada do Guia Interativo v2 — 8 semanas, 56 aulas.
-   Mantém o formato consumido por app.js e a progressão cronológica original. */
+/* Currículo V2 consolidado: 8 semanas, 56 aulas, mantendo o formato consumido por app.js. */
 window.CURRICULUM = {
   "weeks": [
     {
@@ -79,7 +78,7 @@ window.CURRICULUM = {
           "Apresentação pessoal",
           "Cumprimente alguém e diga nome, idade, nacionalidade e cidade.",
           "I am... / My name is...",
-          "Hello. My name is Jeferson. I'm 31 years old. I'm Brazilian. I live in Brasília.",
+          "Hello. My name is Jeferson. I'm 32 years old. I'm Brazilian. I live in Brasília.",
           "Complete: My name ___ Jeferson. I ___ Brazilian. I ___ in Brazil.",
           "is; am; live — Use \"is\" com \"My name\", \"am\" com \"I\", e \"live\" para dizer onde mora.",
           "Grave uma apresentação de 30 segundos sem ler.",
@@ -182,53 +181,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Não tente imitar um sotaque perfeito. Priorize sons compreensíveis, ritmo de frase e palavras-chave. Em inglês, a palavra importante costuma receber mais destaque do que as palavras pequenas.",
-      "simulation": {
-        "title": "Primeiro encontro com colega de escola em Dublin",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Hi! Welcome to Dublin. Tell me a little about yourself!",
-            "options": [
-              [
-                "Hi! My name is Carla. I'm from Brazil and I'm here to study English.",
-                "adequada",
-                "Adequada: você cumprimentou, disse seu nome, país de origem e motivo com clareza. Resposta seguinte: Nice to meet you, Carla! What do you usually do in your free time?"
-              ],
-              [
-                "Hello, I Carla, Brazil. Study English.",
-                "parcialmente adequada",
-                "Parcialmente adequada: a pessoa entende sua ideia principal, mas faltam os moldes \"My name is...\" e \"I'm from...\". Tente usar o molde completo na próxima. Resposta seguinte: Oh, nice! Brazil is great. What do you like doing in your free time?"
-              ],
-              [
-                "Yes, the weather is cold today.",
-                "inadequada",
-                "Inadequada: mudou de assunto e não respondeu à pergunta sobre quem você é. Resposta seguinte: True! Haha, but tell me: what is your name and where are you from?"
+      "simulation": [
+        {
+          "title": "Primeiro encontro com colega de escola em Dublin",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Hi! Welcome to Dublin. Tell me a little about yourself!",
+              "options": [
+                [
+                  "Hi! My name is Carla. I'm from Brazil and I'm here to study English.",
+                  "adequada",
+                  "Adequada: você cumprimentou, disse seu nome, país de origem e motivo com clareza. Resposta seguinte: Nice to meet you, Carla! What do you usually do in your free time?"
+                ],
+                [
+                  "Hello, I Carla, Brazil. Study English.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a pessoa entende sua ideia principal, mas faltam os moldes \"My name is...\" e \"I'm from...\". Tente usar o molde completo na próxima. Resposta seguinte: Oh, nice! Brazil is great. What do you like doing in your free time?"
+                ],
+                [
+                  "Yes, the weather is cold today.",
+                  "inadequada",
+                  "Inadequada: mudou de assunto e não respondeu à pergunta sobre quem você é. Resposta seguinte: True! Haha, but tell me: what is your name and where are you from?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "What do you like doing in your free time?",
-            "options": [
-              [
-                "In my free time, I like walking and listening to music. And I love coffee!",
-                "adequada",
-                "Adequada: usa perfeitamente \"In my free time, I like...\" com substantivo e -ing. Resposta seguinte: Me too! There is a great café near the school."
-              ],
-              [
-                "I like walk and music. I don't like tea.",
-                "parcialmente adequada",
-                "Parcialmente adequada: totalmente compreensível! Pequeno ajuste opcional: após \"like\", preferimos \"walking\" ou \"to walk\", mas a comunicação funcionou bem. Resposta seguinte: Coffee is better than tea, right? Welcome to class!"
-              ],
-              [
-                "Every day I wake up at seven.",
-                "inadequada",
-                "Inadequada: você contou a hora que acorda em vez de falar dos seus gostos e tempo livre. Resposta seguinte: Oh, early bird! What about hobbies or things you enjoy?"
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "What do you like doing in your free time?",
+              "options": [
+                [
+                  "In my free time, I like walking and listening to music. And I love coffee!",
+                  "adequada",
+                  "Adequada: usa perfeitamente \"In my free time, I like...\" com substantivo e -ing. Resposta seguinte: Me too! There is a great café near the school."
+                ],
+                [
+                  "I like walk and music. I don't like tea.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: totalmente compreensível! Pequeno ajuste opcional: após \"like\", preferimos \"walking\" ou \"to walk\", mas a comunicação funcionou bem. Resposta seguinte: Coffee is better than tea, right? Welcome to class!"
+                ],
+                [
+                  "Every day I wake up at seven.",
+                  "inadequada",
+                  "Inadequada: você contou a hora que acorda em vez de falar dos seus gostos e tempo livre. Resposta seguinte: Oh, early bird! What about hobbies or things you enjoy?"
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "What do you do for work or study, and what is your usual morning routine?",
+              "options": [
+                [
+                  "I work as a support analyst, and every day I wake up at seven and have coffee before class.",
+                  "adequada",
+                  "Adequada: combinou ocupação com rotina diária usando \"I work as...\" e \"Every day, I...\". Resposta seguinte: That sounds like a great routine. See you in class tomorrow!"
+                ],
+                [
+                  "I work analyst. Morning coffee and study.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a ideia chega com clareza; tente incluir \"I work as a/an...\" e verbos completos como \"have coffee\". Resposta seguinte: Got it! See you tomorrow!"
+                ],
+                [
+                  "I have a sister in Brazil.",
+                  "inadequada",
+                  "Inadequada: falou de família em vez de trabalho/estudos e rotina da manhã. Resposta seguinte: Oh, nice! Well, have a good afternoon!"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Conversa rápida na cozinha de uma casa compartilhada",
+          "turns": [
+            {
+              "speaker": "Colega de casa",
+              "line": "Hey! I'm Aoife. I don't think we've met yet — where are you from?",
+              "options": [
+                [
+                  "Hi Aoife! I'm from Brazil. I live in Dublin now for my English course.",
+                  "adequada",
+                  "Adequada: respondeu com naturalidade e usou \"I'm from...\" e \"I live in...\". Resposta seguinte: Welcome to the house! What do you do?"
+                ],
+                [
+                  "Brazil. Name is Lucas.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: passa a informação básica, mas frases curtas como \"I'm from Brazil\" soam mais acolhedoras. Resposta seguinte: Nice to meet you, Lucas! What do you do?"
+                ],
+                [
+                  "I don't like tea.",
+                  "inadequada",
+                  "Inadequada: não respondeu à pergunta \"where are you from?\". Resposta seguinte: Haha, fair enough! So, where are you from?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Colega de casa",
+              "line": "Nice to meet you! Do you work or study here, and what do you usually do after class?",
+              "options": [
+                [
+                  "I'm a student. Usually, I walk in the park and study English at home.",
+                  "adequada",
+                  "Adequada: usou \"I'm a student\" e \"Usually, I...\" para descrever sua tarde. Resposta seguinte: That's nice and quiet. Do you like cooking or eating out?"
+                ],
+                [
+                  "Student. After class walk and study.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível! Pratique colocar o sujeito \"I\" antes do verbo. Resposta seguinte: Cool! Do you like cooking or eating out?"
+                ],
+                [
+                  "Yesterday I went to a café.",
+                  "inadequada",
+                  "Inadequada: a pergunta pede sua ocupação e rotina habitual, não apenas o que fez ontem. Resposta seguinte: Sounds good! And what do you usually do on weekdays?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Colega de casa",
+              "line": "Do you like cooking or do you usually eat quick meals?",
+              "options": [
+                [
+                  "I usually cook simple meals, and I like trying new foods in my free time.",
+                  "adequada",
+                  "Adequada: respondeu com clareza usando frequência e \"I like + -ing\". Resposta seguinte: Awesome, the kitchen is free whenever you need it!"
+                ],
+                [
+                  "I like food, no cook much.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: mensagem entendida; prefira \"I don't cook much\" para negar. Resposta seguinte: No problem at all! Make yourself at home."
+                ],
+                [
+                  "My name is João.",
+                  "inadequada",
+                  "Inadequada: repetiu o nome em vez de falar de hábitos alimentares. Resposta seguinte: Haha, nice to meet you again, João!"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Como você diz naturalmente sua cidade atual usando o molde da Semana 1?",
@@ -513,53 +603,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Não tente imitar um sotaque perfeito. Priorize sons compreensíveis, ritmo de frase e palavras-chave. Nas perguntas, dê destaque para a palavra de informação (Where, What time, repeat).",
-      "simulation": {
-        "title": "Intervalo na escola de inglês em Dublin",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Hi! I'm Liam, your classmate. Everything happens so fast here — did you understand the teacher?",
-            "options": [
-              [
-                "Not everything! Could you speak more slowly, please? Where do you live?",
-                "adequada",
-                "Adequada: você pediu educadamente para falar mais devagar e manteve a conversa com uma pergunta. Resposta seguinte: Sure! I live near the city centre. Do you live near the school?"
-              ],
-              [
-                "Speak slowly please. You live where?",
-                "parcialmente adequada",
-                "Parcialmente adequada: a mensagem foi entendida, mas usar \"Could you...\" e \"Where do you live?\" deixa o pedido muito mais educado. Resposta seguinte: Oh, sorry! I live in Rathmines. And you, do you live near here?"
-              ],
-              [
-                "How do you spell water?",
-                "inadequada",
-                "Inadequada: a pergunta não se conecta ao que o colega acabou de dizer. Resposta seguinte: W-A-T-E-R. Haha, anyway, do you live near the school?"
+      "simulation": [
+        {
+          "title": "Intervalo na escola de inglês em Dublin",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Hi! I'm Liam, your classmate. Everything happens so fast here — did you understand the teacher?",
+              "options": [
+                [
+                  "Not everything! Could you speak more slowly, please? Where do you live?",
+                  "adequada",
+                  "Adequada: você pediu educadamente para falar mais devagar e manteve a conversa com uma pergunta. Resposta seguinte: Sure! I live near the city centre. Do you live near the school?"
+                ],
+                [
+                  "Speak slowly please. You live where?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a mensagem foi entendida, mas usar \"Could you...\" e \"Where do you live?\" deixa o pedido muito mais educado. Resposta seguinte: Oh, sorry! I live in Rathmines. And you, do you live near here?"
+                ],
+                [
+                  "How do you spell water?",
+                  "inadequada",
+                  "Inadequada: a pergunta não se conecta ao que o colega acabou de dizer. Resposta seguinte: W-A-T-E-R. Haha, anyway, do you live near the school?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "Do you live near the school?",
-            "options": [
-              [
-                "No, I don't. I take the bus. What time do you finish class?",
-                "adequada",
-                "Adequada: resposta curta correta (\"No, I don't\") mais nova pergunta para manter o papo. Resposta seguinte: At one o'clock! Let's grab a coffee later."
-              ],
-              [
-                "No, I no live near. Bus twenty minutes.",
-                "parcialmente adequada",
-                "Parcialmente adequada: o colega entende que você mora longe e vai de ônibus. Dica: treine o molde \"No, I don't\". Resposta seguinte: Got it! Twenty minutes by bus is quite good."
-              ],
-              [
-                "Yes, he does.",
-                "inadequada",
-                "Inadequada: \"he does\" responde sobre um homem, não sobre você (\"Do you...?\"). Resposta seguinte: Wait, you mean you live near? Haha, it's okay!"
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Do you live near the school?",
+              "options": [
+                [
+                  "No, I don't. I take the bus. What time do you finish class?",
+                  "adequada",
+                  "Adequada: resposta curta correta (\"No, I don't\") mais nova pergunta para manter o papo. Resposta seguinte: At one o'clock! Let's grab a coffee later."
+                ],
+                [
+                  "No, I no live near. Bus twenty minutes.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o colega entende que você mora longe e vai de ônibus. Dica: treine o molde \"No, I don't\". Resposta seguinte: Got it! Twenty minutes by bus is quite good."
+                ],
+                [
+                  "Yes, he does.",
+                  "inadequada",
+                  "Inadequada: \"he does\" responde sobre um homem, não sobre você (\"Do you...?\"). Resposta seguinte: Wait, you mean you live near? Haha, it's okay!"
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Could you spell your surname for the group chat, and how often do you go to the city centre?",
+              "options": [
+                [
+                  "Sure! It's F-E-R-R-E-I-R-A. I go to the city centre almost every day.",
+                  "adequada",
+                  "Adequada: soletrou com clareza e respondeu à frequência com \"every day\". Resposta seguinte: Got it, thanks! See you after class."
+                ],
+                [
+                  "Spell F-E-R-R-E-I-R-A. Go city centre often.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: dá para entender, mas usar \"It's...\" e \"I go...\" deixa a resposta mais natural. Resposta seguinte: Perfect, got your name in the chat!"
+                ],
+                [
+                  "Could I have some water, please?",
+                  "inadequada",
+                  "Inadequada: pediu água em vez de responder sobre o sobrenome e a frequência. Resposta seguinte: Sure, water is over there — so how do you spell your surname?"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Confirmando cadastro e horário na recepção",
+          "turns": [
+            {
+              "speaker": "Recepcionista",
+              "line": "Good morning! Could you confirm your surname and how to spell it, please?",
+              "options": [
+                [
+                  "Good morning! My surname is Ferreira. That's F-E-R-R-E-I-R-A.",
+                  "adequada",
+                  "Adequada: resposta objetiva, clara e educada. Resposta seguinte: Thank you! What time does your class start?"
+                ],
+                [
+                  "Ferreira. F-E-R-R-E-I-R-A.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: funciona no balcão, mas uma frase completa dá mais segurança. Resposta seguinte: Great, thanks! And what time does your class start?"
+                ],
+                [
+                  "I don't understand tea.",
+                  "inadequada",
+                  "Inadequada: não respondeu ao pedido do sobrenome nem pediu para repetir. Resposta seguinte: Sorry, I asked for your surname and spelling!"
+                ]
+              ]
+            },
+            {
+              "speaker": "Recepcionista",
+              "line": "What time does your class start, and does your friend study here too?",
+              "options": [
+                [
+                  "My class starts at nine a.m. No, my friend doesn't study here.",
+                  "adequada",
+                  "Adequada: informou o horário e respondeu corretamente sobre \"does your friend\" com \"doesn't\". Resposta seguinte: Got it! Do you need anything else today?"
+                ],
+                [
+                  "Nine o'clock. Friend no study here.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível! Pratique \"doesn't\" na negativa com he/she/friend. Resposta seguinte: Okay, nine o'clock! Anything else?"
+                ],
+                [
+                  "Yes, I do.",
+                  "inadequada",
+                  "Inadequada: respondeu apenas com \"Yes, I do\" para perguntas de horário e de outra pessoa. Resposta seguinte: Could you repeat the time for me, please?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Recepcionista",
+              "line": "Is there anything else I can help you with?",
+              "options": [
+                [
+                  "Could you tell me where the room is, please? Sorry, could you repeat the room number?",
+                  "adequada",
+                  "Adequada: combinou pedido de localização com pedido educado de repetição. Resposta seguinte: Sure, it's Room 12 on the first floor!"
+                ],
+                [
+                  "Where room? Repeat number please.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o recepcionista entende, mas \"Could you repeat that, please?\" é mais polido. Resposta seguinte: No problem, it's Room 12!"
+                ],
+                [
+                  "How much is this?",
+                  "inadequada",
+                  "Inadequada: perguntou preço em um contexto de informação de sala escolar. Resposta seguinte: There's no fee for room info — it's Room 12!"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Você não entendeu o funcionário do ônibus. Qual frase é a mais adequada?",
@@ -844,53 +1025,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Priorize clareza nas palavras-chave de viagem: gate, passport, luggage, reservation, city centre. Fale em velocidade calma para o atendente entender de primeira.",
-      "simulation": {
-        "title": "Chegada ao aeroporto de Dublin e check-in",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Good morning. Why are you visiting Ireland and where are you staying? (Prática de inglês — responda com dados verdadeiros)",
-            "options": [
-              [
-                "Good morning. I'm here to study English. I'm staying at a student accommodation in Dublin.",
-                "adequada",
-                "Adequada: resposta direta, verdadeira, educada e usando exatamente os moldes da semana. Resposta seguinte: Thank you. Have a nice stay! Next, at the hostel reception: Hello, can I help you?"
-              ],
-              [
-                "Study English. Hostel Dublin.",
-                "parcialmente adequada",
-                "Parcialmente adequada: passa a informação básica, mas frases completas com \"I'm here to...\" e \"I'm staying at...\" ficam muito mais claras. Resposta seguinte: Okay, studying English. Enjoy Dublin! At the hostel: Hello, welcome!"
-              ],
-              [
-                "My bag is missing and I like pizza.",
-                "inadequada",
-                "Inadequada: não respondeu ao motivo da viagem nem à hospedagem. Resposta seguinte: Sorry to hear about your bag, but first: why are you visiting Ireland?"
+      "simulation": [
+        {
+          "title": "Chegada ao aeroporto de Dublin e check-in",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Good morning. Why are you visiting Ireland and where are you staying? (Prática de inglês — responda com dados verdadeiros)",
+              "options": [
+                [
+                  "Good morning. I'm here to study English. I'm staying at a student accommodation in Dublin.",
+                  "adequada",
+                  "Adequada: resposta direta, verdadeira, educada e usando exatamente os moldes da semana. Resposta seguinte: Thank you. Have a nice stay! Next, at the hostel reception: Hello, can I help you?"
+                ],
+                [
+                  "Study English. Hostel Dublin.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: passa a informação básica, mas frases completas com \"I'm here to...\" e \"I'm staying at...\" ficam muito mais claras. Resposta seguinte: Okay, studying English. Enjoy Dublin! At the hostel: Hello, welcome!"
+                ],
+                [
+                  "My bag is missing and I like pizza.",
+                  "inadequada",
+                  "Inadequada: não respondeu ao motivo da viagem nem à hospedagem. Resposta seguinte: Sorry to hear about your bag, but first: why are you visiting Ireland?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "Welcome to the hostel! Do you have a reservation?",
-            "options": [
-              [
-                "Yes, I have a booking under my full name. Also, what time is check-out?",
-                "adequada",
-                "Adequada: confirmou a reserva com \"under\" e já fez uma pergunta prática sobre o check-out. Resposta seguinte: Found it! Check-out is at eleven a.m. Here is your key."
-              ],
-              [
-                "Yes, reservation my name. Time check-out?",
-                "parcialmente adequada",
-                "Parcialmente adequada: o recepcionista entende perfeitamente o que você precisa, mas tente praticar \"I have a booking under...\" na próxima. Resposta seguinte: Here you go! Check-out is at eleven."
-              ],
-              [
-                "Where is gate twenty?",
-                "inadequada",
-                "Inadequada: você já está no hostel, não no portão de embarque do aeroporto. Resposta seguinte: This is the hostel reception! Did you book a room here?"
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Welcome to the hostel! Do you have a reservation?",
+              "options": [
+                [
+                  "Yes, I have a booking under my full name. Also, what time is check-out?",
+                  "adequada",
+                  "Adequada: confirmou a reserva com \"under\" e já fez uma pergunta prática sobre o check-out. Resposta seguinte: Found it! Check-out is at eleven a.m. Here is your key."
+                ],
+                [
+                  "Yes, reservation my name. Time check-out?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o recepcionista entende perfeitamente o que você precisa, mas tente praticar \"I have a booking under...\" na próxima. Resposta seguinte: Here you go! Check-out is at eleven."
+                ],
+                [
+                  "Where is gate twenty?",
+                  "inadequada",
+                  "Inadequada: você já está no hostel, não no portão de embarque do aeroporto. Resposta seguinte: This is the hostel reception! Did you book a room here?"
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Here is your key! Do you need any help with your luggage or getting to the city centre?",
+              "options": [
+                [
+                  "Yes, please! I need help with my luggage, and how do I get to the city centre?",
+                  "adequada",
+                  "Adequada: usou \"I need help with...\" e \"How do I get to...?\" com precisão. Resposta seguinte: The lift is right there, and the bus stop is two minutes away!"
+                ],
+                [
+                  "Help luggage please. City centre how?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o recepcionista entende seus dois pedidos; use \"How do I get to...?\" para direções. Resposta seguinte: No problem, the bus stop is right near the corner!"
+                ],
+                [
+                  "I'm here to study English.",
+                  "inadequada",
+                  "Inadequada: não respondeu sobre bagagem nem sobre como ir ao centro. Resposta seguinte: Great! Let me know if you need help with your bags."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bagagem e transporte na chegada",
+          "turns": [
+            {
+              "speaker": "Atendente do aeroporto",
+              "line": "Hi! Can I help you at the baggage desk?",
+              "options": [
+                [
+                  "Hello, my bag is missing. I need help with my luggage, please.",
+                  "adequada",
+                  "Adequada: comunicou o problema com clareza usando \"My bag is missing\" e \"I need help with...\". Resposta seguinte: Let's check your flight details. Where can I find your boarding pass?"
+                ],
+                [
+                  "Bag missing. No suitcase.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a mensagem chega, mas \"My bag is missing\" é o molde ideal. Resposta seguinte: Okay, let's check that right away!"
+                ],
+                [
+                  "What time is check-out?",
+                  "inadequada",
+                  "Inadequada: check-out pertence à hospedagem, não ao balcão de bagagem do aeroporto. Resposta seguinte: This is baggage assistance — is your suitcase missing?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Atendente do aeroporto",
+              "line": "We're checking your bag now. Where are you staying tonight?",
+              "options": [
+                [
+                  "I'm staying at a hotel in Dublin for three nights. Here is my reservation.",
+                  "adequada",
+                  "Adequada: informou hospedagem, duração e apresentou a reserva com clareza. Resposta seguinte: Perfect, we have your address on file."
+                ],
+                [
+                  "Staying hotel Dublin three nights.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível; lembre de \"I'm staying at... for...\". Resposta seguinte: Got it, thanks!"
+                ],
+                [
+                  "Where is gate five?",
+                  "inadequada",
+                  "Inadequada: não respondeu onde vai ficar esta noite. Resposta seguinte: Just to note your address — where are you staying?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Motorista / Orientação",
+              "line": "Next stop is near the city centre. Where can I drop you off or can I help with anything?",
+              "options": [
+                [
+                  "Thank you! How do I get to my hostel from there, and where can I get a taxi if needed?",
+                  "adequada",
+                  "Adequada: combinou agradecimento com perguntas práticas de deslocamento. Resposta seguinte: Walk straight for five minutes, and there is a taxi rank right by the station!"
+                ],
+                [
+                  "Thanks. Hostel how? Taxi where?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: dá para entender; tente \"How do I get to...?\" e \"Where can I...?\" na próxima. Resposta seguinte: Go straight for five minutes!"
+                ],
+                [
+                  "I have a reservation under Maria.",
+                  "inadequada",
+                  "Inadequada: não respondeu sobre o trajeto nem o táxi. Resposta seguinte: Sure thing — just let me know if you need directions!"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Para perguntar como chegar ao centro de Dublin, diga:",
@@ -997,7 +1269,8 @@ window.CURRICULUM = {
     },
     {
       "id": 4,
-      "title": "Comida, compras e dinheiro",      "objective": "Pedir comida, entender preços, comprar itens básicos e resolver pagamentos.",
+      "title": "Comida, compras e dinheiro",
+      "objective": "Pedir comida, entender preços, comprar itens básicos e resolver pagamentos.",
       "patterns": [
         [
           "Can I have...?",
@@ -1174,53 +1447,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Destaque o item pedido e a palavra \"please\": \"I'd like a FLAT WHITE and a CHEESE SANDWICH, please.\" Números e valores ganham ênfase no diálogo.",
-      "simulation": {
-        "title": "Pedindo em um café e pagando em Dublin",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Hi there! What can I get for you today?",
-            "options": [
-              [
-                "Hi! I'd like a flat white and a cheese sandwich, please. Does it contain nuts?",
-                "adequada",
-                "Adequada: pedido claro, educado e com pergunta sobre ingredientes. Resposta seguinte: No nuts in the sandwich! That's eight euros fifty. Anything else?"
-              ],
-              [
-                "I want one coffee and sandwich. Have nuts?",
-                "parcialmente adequada",
-                "Parcialmente adequada: o atendente entende o pedido e a dúvida. Para soar mais natural e educado, prefira \"I'd like...\" e \"Does this contain...?\". Resposta seguinte: No nuts! That comes to eight fifty. Would you like anything else?"
-              ],
-              [
-                "Where is the boarding gate?",
-                "inadequada",
-                "Inadequada: fora do contexto de um café. Resposta seguinte: Haha, you're in a café, not the airport! What would you like to order?"
+      "simulation": [
+        {
+          "title": "Pedindo em um café e pagando em Dublin",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Hi there! What can I get for you today?",
+              "options": [
+                [
+                  "Hi! I'd like a flat white and a cheese sandwich, please. Does it contain nuts?",
+                  "adequada",
+                  "Adequada: pedido claro, educado e com pergunta sobre ingredientes. Resposta seguinte: No nuts in the sandwich! That's eight euros fifty. Anything else?"
+                ],
+                [
+                  "I want one coffee and sandwich. Have nuts?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o atendente entende o pedido e a dúvida. Para soar mais natural e educado, prefira \"I'd like...\" e \"Does this contain...?\". Resposta seguinte: No nuts! That comes to eight fifty. Would you like anything else?"
+                ],
+                [
+                  "Where is the boarding gate?",
+                  "inadequada",
+                  "Inadequada: fora do contexto de um café. Resposta seguinte: Haha, you're in a café, not the airport! What would you like to order?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "That's eight euros fifty. How would you like to pay?",
-            "options": [
-              [
-                "That's all, thanks. Can I pay by card? Could I have a receipt, please?",
-                "adequada",
-                "Adequada: combinou três moldes úteis da semana com total naturalidade. Resposta seguinte: Of course! Tap here. Here's your receipt. Have a lovely day!"
-              ],
-              [
-                "Pay card please. Receipt?",
-                "parcialmente adequada",
-                "Parcialmente adequada: a comunicação funcionou, mesmo bem curta. Use \"Can I pay by card?\" quando quiser soar mais fluido. Resposta seguinte: Sure, just tap your card. Here is your receipt!"
-              ],
-              [
-                "I don't eat meat.",
-                "inadequada",
-                "Inadequada: o atendente perguntou a forma de pagamento. Resposta seguinte: Oh, good to know, the cheese sandwich is vegetarian! Cash or card?"
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "That's eight euros fifty. How would you like to pay?",
+              "options": [
+                [
+                  "That's all, thanks. Can I pay by card? Could I have a receipt, please?",
+                  "adequada",
+                  "Adequada: combinou três moldes úteis da semana com total naturalidade. Resposta seguinte: Of course! Tap here. Here's your receipt. Have a lovely day!"
+                ],
+                [
+                  "Pay card please. Receipt?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a comunicação funcionou, mesmo bem curta. Use \"Can I pay by card?\" quando quiser soar mais fluido. Resposta seguinte: Sure, just tap your card. Here is your receipt!"
+                ],
+                [
+                  "I don't eat meat.",
+                  "inadequada",
+                  "Inadequada: o atendente perguntou a forma de pagamento. Resposta seguinte: Oh, good to know, the cheese sandwich is vegetarian! Cash or card?"
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Here's your receipt and your change. Would you like a bag for your sandwich?",
+              "options": [
+                [
+                  "No, that's all, thanks! Have a nice day.",
+                  "adequada",
+                  "Adequada: encerrou o pedido com educação e clareza. Resposta seguinte: Thanks, you too!"
+                ],
+                [
+                  "No bag, thanks.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: direto e compreensível no balcão. Resposta seguinte: No problem, have a good one!"
+                ],
+                [
+                  "How much are these shoes?",
+                  "inadequada",
+                  "Inadequada: pergunta fora do contexto no encerramento do café. Resposta seguinte: Haha, we only sell coffee and food here!"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Comprando roupa e verificando preço e tamanho",
+          "turns": [
+            {
+              "speaker": "Atendente da loja",
+              "line": "Hello! Let me know if you're looking for anything specific today.",
+              "options": [
+                [
+                  "Hi! How much is this jacket, and do you have it in medium?",
+                  "adequada",
+                  "Adequada: perguntou preço e tamanho usando os moldes da semana. Resposta seguinte: It's forty-five euros, and let me check if we have medium."
+                ],
+                [
+                  "How much jacket? Medium have?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a atendente entende; tente \"How much is this jacket?\" e \"Do you have this in medium?\". Resposta seguinte: Forty-five euros — let's check the size!"
+                ],
+                [
+                  "Could we have the bill, please?",
+                  "inadequada",
+                  "Inadequada: em loja de roupas você pergunta preço/tamanho, não \"the bill\" de restaurante. Resposta seguinte: Sure! Are you looking for a specific item?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Atendente da loja",
+              "line": "We have medium right here. Would you like to try it on?",
+              "options": [
+                [
+                  "Yes, please! Can I try it on? Is it cheap or expensive compared to the other one?",
+                  "adequada",
+                  "Adequada: usou \"Can I try it on?\" e vocabulário de preço com naturalidade. Resposta seguinte: The fitting room is right over there!"
+                ],
+                [
+                  "Try it on please.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: simples e funcional na loja. Resposta seguinte: Sure, go ahead!"
+                ],
+                [
+                  "I don't eat nuts.",
+                  "inadequada",
+                  "Inadequada: restrição alimentar não se aplica a experimentar casaco. Resposta seguinte: Haha, no nuts on the jacket! Want to try it on?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Atendente da loja",
+              "line": "How did it fit? Card or cash today?",
+              "options": [
+                [
+                  "It fits well! That's all, thanks. Can I pay by card?",
+                  "adequada",
+                  "Adequada: encerrou a compra e pediu pagamento no cartão com o molde certo. Resposta seguinte: Of course, just tap here!"
+                ],
+                [
+                  "Good. Card please.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível; \"Can I pay by card?\" soa mais completo. Resposta seguinte: Sure thing!"
+                ],
+                [
+                  "I'm staying at a hostel.",
+                  "inadequada",
+                  "Inadequada: não respondeu sobre a roupa nem sobre o pagamento. Resposta seguinte: Nice! So, card or cash for the jacket?"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Para perguntar o preço de vários itens (sapatos, maçãs), qual molde usar?",
@@ -1505,53 +1869,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Marque a palavra de tempo logo no início (\"YESTERDAY\", \"LAST WEEKEND\") e os verbos no passado (went, had, saw, bought).",
-      "simulation": {
-        "title": "Contando sobre o fim de semana na aula de segunda",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Morning! Did you do anything nice last weekend?",
-            "options": [
-              [
-                "Yes! Last Saturday, I went to a beautiful park, met a friend and had lunch at a café.",
-                "adequada",
-                "Adequada: conectou três ações no passado com fluidez e vocabulário natural. Resposta seguinte: Sounds lovely! How was the weather?"
-              ],
-              [
-                "Yes, I go to park and I meet friend. We eat lunch.",
-                "parcialmente adequada",
-                "Parcialmente adequada: sua história é totalmente compreensível pelo contexto! Quando puder, troque go/meet/eat por went/met/had. Resposta seguinte: Nice! And was the weather good?"
-              ],
-              [
-                "I'm going to study tomorrow.",
-                "inadequada",
-                "Inadequada: você falou sobre amanhã em resposta a uma pergunta sobre o fim de semana passado. Resposta seguinte: Good plan for tomorrow! What about last weekend, though?"
+      "simulation": [
+        {
+          "title": "Contando sobre o fim de semana na aula de segunda",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Morning! Did you do anything nice last weekend?",
+              "options": [
+                [
+                  "Yes! Last Saturday, I went to a beautiful park, met a friend and had lunch at a café.",
+                  "adequada",
+                  "Adequada: conectou três ações no passado com fluidez e vocabulário natural. Resposta seguinte: Sounds lovely! How was the weather?"
+                ],
+                [
+                  "Yes, I go to park and I meet friend. We eat lunch.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: sua história é totalmente compreensível pelo contexto! Quando puder, troque go/meet/eat por went/met/had. Resposta seguinte: Nice! And was the weather good?"
+                ],
+                [
+                  "I'm going to study tomorrow.",
+                  "inadequada",
+                  "Inadequada: você falou sobre amanhã em resposta a uma pergunta sobre o fim de semana passado. Resposta seguinte: Good plan for tomorrow! What about last weekend, though?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "How was the weather and did you enjoy it?",
-            "options": [
-              [
-                "It was cold and rainy, but I really enjoyed it! Where did you go?",
-                "adequada",
-                "Adequada: usou \"It was...\", \"enjoyed\" e devolveu a pergunta no passado com \"Where did you go?\". Resposta seguinte: Classic Irish weather! I stayed home and watched a film."
-              ],
-              [
-                "Weather cold, rain, good day.",
-                "parcialmente adequada",
-                "Parcialmente adequada: comunica perfeitamente o sentimento e o clima. Tente montar com \"It was cold...\". Resposta seguinte: Haha, typical Dublin! Glad it was a good day."
-              ],
-              [
-                "Yes, I have a reservation.",
-                "inadequada",
-                "Inadequada: resposta desconexa para uma pergunta sobre clima e diversão. Resposta seguinte: A reservation? Oh, maybe at the café! Glad you liked it."
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "How was the weather and did you enjoy it?",
+              "options": [
+                [
+                  "It was cold and rainy, but I really enjoyed it! Where did you go?",
+                  "adequada",
+                  "Adequada: usou \"It was...\", \"enjoyed\" e devolveu a pergunta no passado com \"Where did you go?\". Resposta seguinte: Classic Irish weather! I stayed home and watched a film."
+                ],
+                [
+                  "Weather cold, rain, good day.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: comunica perfeitamente o sentimento e o clima. Tente montar com \"It was cold...\". Resposta seguinte: Haha, typical Dublin! Glad it was a good day."
+                ],
+                [
+                  "Yes, I have a reservation.",
+                  "inadequada",
+                  "Inadequada: resposta desconexa para uma pergunta sobre clima e diversão. Resposta seguinte: A reservation? Oh, maybe at the café! Glad you liked it."
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "What did you do yesterday evening, and did you buy anything?",
+              "options": [
+                [
+                  "Yesterday evening, I stayed home, had dinner and bought some groceries.",
+                  "adequada",
+                  "Adequada: manteve o passado simples com \"stayed\", \"had\" e \"bought\". Resposta seguinte: Nice and relaxing before class!"
+                ],
+                [
+                  "Yesterday stay home, buy groceries.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível; use \"stayed\" e \"bought\" para marcar o passado. Resposta seguinte: Sounds good!"
+                ],
+                [
+                  "Every day I wake up at six.",
+                  "inadequada",
+                  "Inadequada: rotina no presente não responde sobre ontem à noite. Resposta seguinte: Haha, and what about last night?"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Relatando um passeio rápido pela cidade",
+          "turns": [
+            {
+              "speaker": "Colega",
+              "line": "I saw you near the river yesterday! Where did you go?",
+              "options": [
+                [
+                  "Yesterday, I went to the city centre and saw a nice bookshop.",
+                  "adequada",
+                  "Adequada: usou \"went\" e \"saw\" corretamente para responder onde foi e o que viu. Resposta seguinte: Oh, cool! Did you buy a book?"
+                ],
+                [
+                  "Yesterday go centre, see bookshop.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a ideia passa; pratique \"went\" e \"saw\". Resposta seguinte: Nice! Did you buy anything?"
+                ],
+                [
+                  "Can I pay by card?",
+                  "inadequada",
+                  "Inadequada: pergunta de pagamento fora do relato de passeio. Resposta seguinte: Haha, no card needed to chat — where did you go yesterday?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Colega",
+              "line": "Did you buy anything, and how was the food you had?",
+              "options": [
+                [
+                  "I bought a coffee, and the soup I had was really good!",
+                  "adequada",
+                  "Adequada: usou passado irregular (\"bought\", \"had\") e \"was\" para avaliar a comida. Resposta seguinte: Glad it was good! Did you meet anyone there?"
+                ],
+                [
+                  "Buy coffee, soup was good.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: claro e direto; lembre de \"bought\". Resposta seguinte: Great! Did you meet anyone?"
+                ],
+                [
+                  "No, I don't.",
+                  "inadequada",
+                  "Inadequada: \"No, I don't\" está no presente e não responde sobre compra nem comida. Resposta seguinte: Let's try again: did you buy anything yesterday?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Colega",
+              "line": "Did you enjoy the walk back home?",
+              "options": [
+                [
+                  "Yes, I enjoyed it a lot! It wasn't raining when I walked back.",
+                  "adequada",
+                  "Adequada: respondeu com \"enjoyed\" e completou o relato com naturalidade. Resposta seguinte: Lucky you — no rain in Dublin is a win!"
+                ],
+                [
+                  "Yes, enjoyed walk.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: boa resposta no passado! Resposta seguinte: Awesome!"
+                ],
+                [
+                  "Where is the bus stop?",
+                  "inadequada",
+                  "Inadequada: mudou o tema para direções no fim do relato. Resposta seguinte: It's just around the corner! Anyway, glad you had a nice walk."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Qual frase está corretamente no passado simples?",
@@ -1836,53 +2291,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Enfatize o objeto do problema e o verbo negativo: \"The HEATING DOESN'T WORK.\" e \"TOP UP my Leap Card.\"",
-      "simulation": {
-        "title": "Falando com o anfitrião sobre a casa e o ônibus",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Hi! Is everything okay with your room today?",
-            "options": [
-              [
-                "Hi! Thanks for asking. Actually, the heating doesn't work. Could you help me with it, please?",
-                "adequada",
-                "Adequada: educada, direta e usa perfeitamente o molde \"doesn't work\" + \"Could you help me with...\". Resposta seguinte: Oh, I'll check the heating right away! Anything else you need?"
-              ],
-              [
-                "Heating no work in my room. Help please.",
-                "parcialmente adequada",
-                "Parcialmente adequada: o anfitrião entende imediatamente que o aquecedor não funciona. Pratique o molde \"The heating doesn't work\". Resposta seguinte: Got it, I'll look at the heating now. Need anything else?"
-              ],
-              [
-                "There is a supermarket nearby.",
-                "inadequada",
-                "Inadequada: não informou se está tudo bem nem apresentou nenhuma dúvida ou problema. Resposta seguinte: Yes, it's very convenient! Everything okay in the room?"
+      "simulation": [
+        {
+          "title": "Falando com o anfitrião sobre a casa e o ônibus",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Hi! Is everything okay with your room today?",
+              "options": [
+                [
+                  "Hi! Thanks for asking. Actually, the heating doesn't work. Could you help me with it, please?",
+                  "adequada",
+                  "Adequada: educada, direta e usa perfeitamente o molde \"doesn't work\" + \"Could you help me with...\". Resposta seguinte: Oh, I'll check the heating right away! Anything else you need?"
+                ],
+                [
+                  "Heating no work in my room. Help please.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o anfitrião entende imediatamente que o aquecedor não funciona. Pratique o molde \"The heating doesn't work\". Resposta seguinte: Got it, I'll look at the heating now. Need anything else?"
+                ],
+                [
+                  "There is a supermarket nearby.",
+                  "inadequada",
+                  "Inadequada: não informou se está tudo bem nem apresentou nenhuma dúvida ou problema. Resposta seguinte: Yes, it's very convenient! Everything okay in the room?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "By the way, do you know how to get to your school tomorrow?",
-            "options": [
-              [
-                "Is there a bus stop near here? Also, I need to top up my Leap Card.",
-                "adequada",
-                "Adequada: perguntou sobre o ponto de ônibus e usou \"top up\" com precisão irlandesa. Resposta seguinte: Yes! Go straight, turn left at the traffic lights. You can top up your card at the shop there."
-              ],
-              [
-                "Where bus stop? I need put money card.",
-                "parcialmente adequada",
-                "Parcialmente adequada: compreensível! Lembre-se de \"Is there a bus stop...?\" e \"top up\". Resposta seguinte: Turn left at the lights, and the shop can top up your card!"
-              ],
-              [
-                "I bought a sandwich yesterday.",
-                "inadequada",
-                "Inadequada: fugiu totalmente do assunto sobre transporte para a escola. Resposta seguinte: Haha, nice! Well, the bus stop is just around the corner."
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "By the way, do you know how to get to your school tomorrow?",
+              "options": [
+                [
+                  "Is there a bus stop near here? Also, I need to top up my Leap Card.",
+                  "adequada",
+                  "Adequada: perguntou sobre o ponto de ônibus e usou \"top up\" com precisão irlandesa. Resposta seguinte: Yes! Go straight, turn left at the traffic lights. You can top up your card at the shop there."
+                ],
+                [
+                  "Where bus stop? I need put money card.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível! Lembre-se de \"Is there a bus stop...?\" e \"top up\". Resposta seguinte: Turn left at the lights, and the shop can top up your card!"
+                ],
+                [
+                  "I bought a sandwich yesterday.",
+                  "inadequada",
+                  "Inadequada: fugiu totalmente do assunto sobre transporte para a escola. Resposta seguinte: Haha, nice! Well, the bus stop is just around the corner."
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Are there any other things you want to check about the house or the route?",
+              "options": [
+                [
+                  "There is a shared kitchen, right? Where should I get off the bus for the city centre?",
+                  "adequada",
+                  "Adequada: usou \"There is\" e \"Where should I get off?\" de forma prática. Resposta seguinte: Yes, shared kitchen! Get off right after the bridge."
+                ],
+                [
+                  "Kitchen shared? Get off where?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: funciona no dia a dia; tente \"Where should I get off?\". Resposta seguinte: Right after the bridge!"
+                ],
+                [
+                  "I have a headache.",
+                  "inadequada",
+                  "Inadequada: misturou sintoma físico com perguntas sobre casa e rota. Resposta seguinte: Oh, sorry to hear that! Let me know if you need anything for the room."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "No ponto de ônibus e recarregando o Leap Card",
+          "turns": [
+            {
+              "speaker": "Passageiro / Funcionário",
+              "line": "Morning! Are you waiting for the bus into town?",
+              "options": [
+                [
+                  "Morning! Does this bus go to the city centre, and where should I get off?",
+                  "adequada",
+                  "Adequada: confirmou a rota e perguntou onde descer com clareza. Resposta seguinte: Yes, it goes right into town — get off at O'Connell Street."
+                ],
+                [
+                  "Bus city centre? Where get off?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível; use \"Does this bus go to...?\" na próxima. Resposta seguinte: Yes, get off at O'Connell Street!"
+                ],
+                [
+                  "The shower doesn't work.",
+                  "inadequada",
+                  "Inadequada: problema do chuveiro não se resolve no ponto de ônibus. Resposta seguinte: Haha, wrong place for plumbing! Are you going to the city centre?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Funcionário da loja",
+              "line": "Hi there! How can I help you at the counter?",
+              "options": [
+                [
+                  "Hi! I need to top up my Leap Card, please. Is there a queue?",
+                  "adequada",
+                  "Adequada: usou \"I need to top up...\" e vocabulário local com naturalidade. Resposta seguinte: No queue at all! How much would you like to top up?"
+                ],
+                [
+                  "Top up Leap Card please.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: claro e objetivo no balcão. Resposta seguinte: Sure, how much?"
+                ],
+                [
+                  "Turn left at the lights.",
+                  "inadequada",
+                  "Inadequada: você deu uma direção em vez de pedir o que precisa no balcão. Resposta seguinte: Sure, left at the lights — did you want to top up your card?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Funcionário da loja",
+              "line": "All set! Your Leap Card is topped up. Anything else?",
+              "options": [
+                [
+                  "That's all, thanks! How can I get to the nearest stop from here?",
+                  "adequada",
+                  "Adequada: agradeceu e pediu orientação curta para o ponto. Resposta seguinte: Go straight and turn right — it's right there!"
+                ],
+                [
+                  "Thanks! Stop near here?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível; tente \"How can I get to...?\" para direções. Resposta seguinte: Go straight and turn right!"
+                ],
+                [
+                  "There are two bathrooms.",
+                  "inadequada",
+                  "Inadequada: informação de casa fora de contexto na loja. Resposta seguinte: Haha, nice! Have a good trip!"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Em Dublin, você precisa colocar crédito no cartão de ônibus. Como dizer?",
@@ -1996,7 +2542,8 @@ window.CURRICULUM = {
           "I don't feel well.",
           "I don't feel well today."
         ],
-        [          "I have a...",
+        [
+          "I have a...",
           "I have a headache."
         ],
         [
@@ -2166,53 +2713,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Em imprevistos, mantenha a voz calma e enfatize o essencial: \"I LOST my WALLET\", \"I HAVE a HEADACHE\", \"I NEED HELP\".",
-      "simulation": {
-        "title": "Na farmácia e relatando um objeto perdido",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Hello, welcome to the pharmacy. How can I help you today?",
-            "options": [
-              [
-                "Hi, I don't feel well. I have a headache. I need something for it, please.",
-                "adequada",
-                "Adequada: explicou como se sente e pediu orientação sem tentar se autodiagnosticar. Resposta seguinte: I can help with that. Here is something for a headache. Take it with water!"
-              ],
-              [
-                "My head pain. Need medicine.",
-                "parcialmente adequada",
-                "Parcialmente adequada: o farmacêutico entende a necessidade. O molde \"I have a headache / I need something for...\" deixa tudo mais natural. Resposta seguinte: I see, a headache. Let me get something for you."
-              ],
-              [
-                "Can I pay by card for a chicken sandwich?",
-                "inadequada",
-                "Inadequada: você está numa farmácia falando de dor/saúde, não pedindo sanduíche. Resposta seguinte: We're a pharmacy! Do you need medicine or help with something?"
+      "simulation": [
+        {
+          "title": "Na farmácia e relatando um objeto perdido",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Hello, welcome to the pharmacy. How can I help you today?",
+              "options": [
+                [
+                  "Hi, I don't feel well. I have a headache. I need something for it, please.",
+                  "adequada",
+                  "Adequada: explicou como se sente e pediu orientação sem tentar se autodiagnosticar. Resposta seguinte: I can help with that. Here is something for a headache. Take it with water!"
+                ],
+                [
+                  "My head pain. Need medicine.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: o farmacêutico entende a necessidade. O molde \"I have a headache / I need something for...\" deixa tudo mais natural. Resposta seguinte: I see, a headache. Let me get something for you."
+                ],
+                [
+                  "Can I pay by card for a chicken sandwich?",
+                  "inadequada",
+                  "Inadequada: você está numa farmácia falando de dor/saúde, não pedindo sanduíche. Resposta seguinte: We're a pharmacy! Do you need medicine or help with something?"
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "Everything alright? You look worried about something else.",
-            "options": [
-              [
-                "Actually, I lost my wallet. I think I left it on the bus. Could you tell me where the police station is?",
-                "adequada",
-                "Adequada: comunicou o objeto perdido, onde acha que deixou e pediu direção da delegacia. Resposta seguinte: Oh no! Go straight down this street and turn right — the police station is there."
-              ],
-              [
-                "I lose wallet bus. Where police?",
-                "parcialmente adequada",
-                "Parcialmente adequada: em uma emergência a mensagem chega! Se puder, use \"I lost my wallet\" e \"Could you tell me where...\". Resposta seguinte: The police station is right around the corner. Go straight and turn right!"
-              ],
-              [
-                "I'm staying for eight months.",
-                "inadequada",
-                "Inadequada: não explicou qual era o problema nem pediu ajuda. Resposta seguinte: Okay! Let me know if you need help with anything."
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Everything alright? You look worried about something else.",
+              "options": [
+                [
+                  "Actually, I lost my wallet. I think I left it on the bus. Could you tell me where the police station is?",
+                  "adequada",
+                  "Adequada: comunicou o objeto perdido, onde acha que deixou e pediu direção da delegacia. Resposta seguinte: Oh no! Go straight down this street and turn right — the police station is there."
+                ],
+                [
+                  "I lose wallet bus. Where police?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: em uma emergência a mensagem chega! Se puder, use \"I lost my wallet\" e \"Could you tell me where...\". Resposta seguinte: The police station is right around the corner. Go straight and turn right!"
+                ],
+                [
+                  "I'm staying for eight months.",
+                  "inadequada",
+                  "Inadequada: não explicou qual era o problema nem pediu ajuda. Resposta seguinte: Okay! Let me know if you need help with anything."
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "Do you also need to see a doctor or make an appointment today?",
+              "options": [
+                [
+                  "I don't think so, thank you. I just need to rest and check my bag.",
+                  "adequada",
+                  "Adequada: respondeu com clareza e educação à pergunta sobre consulta. Resposta seguinte: Good idea — take care and get some rest!"
+                ],
+                [
+                  "No doctor, rest now.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: claro e rápido; \"I don't need to see a doctor\" é bem natural. Resposta seguinte: Take care!"
+                ],
+                [
+                  "I'd like a flat white, please.",
+                  "inadequada",
+                  "Inadequada: pediu café no fim de uma conversa sobre saúde e objeto perdido. Resposta seguinte: Haha, maybe a quiet tea at home! Take care."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Marcando horário e pedindo ajuda na rua",
+          "turns": [
+            {
+              "speaker": "Recepção da clínica",
+              "line": "Good morning, medical clinic. How can I help you?",
+              "options": [
+                [
+                  "Good morning. Can I make an appointment, please? Is there anything available tomorrow?",
+                  "adequada",
+                  "Adequada: usou \"Can I make an appointment?\" e \"Is there anything available...?\" com precisão. Resposta seguinte: Let me check — we have a slot at ten a.m. tomorrow."
+                ],
+                [
+                  "Make appointment tomorrow please.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível na recepção; \"Can I make an appointment?\" soa mais completo. Resposta seguinte: Sure, we have ten a.m. tomorrow."
+                ],
+                [
+                  "I lost my passport at the hostel.",
+                  "inadequada",
+                  "Inadequada: perda de documento não se trata em marcação médica de rotina. Resposta seguinte: Oh dear, you may want to check with the hostel or local authorities."
+                ]
+              ]
+            },
+            {
+              "speaker": "Pedestre na rua",
+              "line": "Hi, you look lost — is everything okay?",
+              "options": [
+                [
+                  "Excuse me, could you help me? I can't find my address. Could you tell me where the pharmacy is?",
+                  "adequada",
+                  "Adequada: pediu ajuda educadamente e combinou duas perguntas práticas. Resposta seguinte: Of course! The pharmacy is two blocks ahead on your left."
+                ],
+                [
+                  "Help me please. Where pharmacy?",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: direta e útil quando você precisa de orientação rápida. Resposta seguinte: Two blocks ahead on your left!"
+                ],
+                [
+                  "I have a stomachache yesterday.",
+                  "inadequada",
+                  "Inadequada: não explicou qual ajuda precisa na rua. Resposta seguinte: Oh, sorry! Do you need directions to a pharmacy or clinic?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Pedestre na rua",
+              "line": "Do you need me to call anyone or show you on the map?",
+              "options": [
+                [
+                  "Could you show me on the map, please? Thank you so much for your help!",
+                  "adequada",
+                  "Adequada: pediu ajuda visual com clareza e agradeceu com educação. Resposta seguinte: Sure, here it is — you're very welcome!"
+                ],
+                [
+                  "Map please, thanks.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível em um momento corrido. Resposta seguinte: No problem at all!"
+                ],
+                [
+                  "My surname is Ferreira.",
+                  "inadequada",
+                  "Inadequada: respondeu o sobrenome em vez de indicar o que precisa no mapa. Resposta seguinte: Got it! Let's check the map together."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Qual frase pede um horário de consulta corretamente?",
@@ -2497,53 +3135,144 @@ window.CURRICULUM = {
         ]
       ],
       "pronunciationTip": "Conecte suas ideias com ritmo constante. Destaque os motivos (\"because\"), os planos (\"going to\") e os convites (\"Would you like to...?\").",
-      "simulation": {
-        "title": "Entrevista oral final (Speaking Test na escola em Dublin)",
-        "turns": [
-          {
-            "speaker": "Interlocutor",
-            "line": "Welcome! Why are you studying English and what are your plans in Dublin?",
-            "options": [
-              [
-                "I want to improve my English because it's important for my goals. I'm going to study, meet new people and explore the city.",
-                "adequada",
-                "Adequada: conectou motivo (\"because\") e plano futuro (\"I'm going to...\") com clareza total. Resposta seguinte: Great answer! Tell me: what do you usually do every day, and what did you do yesterday?"
-              ],
-              [
-                "I study English for improve. Next week, explore Dublin.",
-                "parcialmente adequada",
-                "Parcialmente adequada: sua ideia foi clara e compreensível. Para um nível A2 ainda melhor, use \"I want to improve\" e \"I'm going to explore\". Resposta seguinte: Nice plan! And how about your routine vs. yesterday?"
-              ],
-              [
-                "Could you repeat? The shower doesn't work.",
-                "inadequada",
-                "Inadequada: misturou problema de moradia com a pergunta da entrevista oral. Resposta seguinte: Haha, sorry about the shower! Let's talk about your daily routine and yesterday."
+      "simulation": [
+        {
+          "title": "Entrevista oral final (Speaking Test na escola em Dublin)",
+          "turns": [
+            {
+              "speaker": "Interlocutor",
+              "line": "Welcome! Why are you studying English and what are your plans in Dublin?",
+              "options": [
+                [
+                  "I want to improve my English because it's important for my goals. I'm going to study, meet new people and explore the city.",
+                  "adequada",
+                  "Adequada: conectou motivo (\"because\") e plano futuro (\"I'm going to...\") com clareza total. Resposta seguinte: Great answer! Tell me: what do you usually do every day, and what did you do yesterday?"
+                ],
+                [
+                  "I study English for improve. Next week, explore Dublin.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: sua ideia foi clara e compreensível. Para um nível A2 ainda melhor, use \"I want to improve\" e \"I'm going to explore\". Resposta seguinte: Nice plan! And how about your routine vs. yesterday?"
+                ],
+                [
+                  "Could you repeat? The shower doesn't work.",
+                  "inadequada",
+                  "Inadequada: misturou problema de moradia com a pergunta da entrevista oral. Resposta seguinte: Haha, sorry about the shower! Let's talk about your daily routine and yesterday."
+                ]
               ]
-            ]
-          },
-          {
-            "speaker": "Interlocutor",
-            "line": "What do you usually do every day, and what did you do yesterday? Also, would you like to join our school coffee club tomorrow?",
-            "options": [
-              [
-                "Every day I study and walk. Yesterday, I went to class and had lunch with a friend. And yes, I'd love to join!",
-                "adequada",
-                "Adequada: alternou presente e passado perfeitamente e aceitou o convite de forma educada. Resposta seguinte: Excellent! You are completely ready for your classes in Dublin!"
-              ],
-              [
-                "Every day study, yesterday go to class. Coffee yes!",
-                "parcialmente adequada",
-                "Parcialmente adequada: a mensagem passou! Lembre de usar \"went\" para ontem e \"I'd love to\" para aceitar convites. Resposta seguinte: See you at the coffee club tomorrow!"
-              ],
-              [
-                "I'd love to, but I'm from Brazil.",
-                "inadequada",
-                "Inadequada: \"I'd love to, but...\" pede um motivo para recusar (como \"I'm busy\"), e você não respondeu sobre rotina/ontem. Resposta seguinte: Oh, maybe next time then! Remember to share your routine too."
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "What do you usually do every day, and what did you do yesterday? Also, would you like to join our school coffee club tomorrow?",
+              "options": [
+                [
+                  "Every day I study and walk. Yesterday, I went to class and had lunch with a friend. And yes, I'd love to join!",
+                  "adequada",
+                  "Adequada: alternou presente e passado perfeitamente e aceitou o convite de forma educada. Resposta seguinte: Excellent! You are completely ready for your classes in Dublin!"
+                ],
+                [
+                  "Every day study, yesterday go to class. Coffee yes!",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a mensagem passou! Lembre de usar \"went\" para ontem e \"I'd love to\" para aceitar convites. Resposta seguinte: See you at the coffee club tomorrow!"
+                ],
+                [
+                  "I'd love to, but I'm from Brazil.",
+                  "inadequada",
+                  "Inadequada: \"I'd love to, but...\" pede um motivo para recusar (como \"I'm busy\"), e você não respondeu sobre rotina/ontem. Resposta seguinte: Oh, maybe next time then! Remember to share your routine too."
+                ]
               ]
-            ]
-          }
-        ]
-      },
+            },
+            {
+              "speaker": "Interlocutor",
+              "line": "What do you think of the city so far, and what do you need to practise most?",
+              "options": [
+                [
+                  "I think Dublin is very friendly, and I need to practise listening every day.",
+                  "adequada",
+                  "Adequada: combinou opinião com \"I think...\" e necessidade de prática com \"I need to...\". Resposta seguinte: That's a great goal — keep practising!"
+                ],
+                [
+                  "I think Dublin good. Need practise listening.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: compreensível; use \"I need to practise\" para completar a estrutura. Resposta seguinte: Great focus!"
+                ],
+                [
+                  "Would you like to have a coffee?",
+                  "inadequada",
+                  "Inadequada: você fez um convite em vez de responder sobre sua opinião e o que precisa praticar. Resposta seguinte: Haha, maybe later — what do you think of Dublin?"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Convites, planos e opiniões com colegas",
+          "turns": [
+            {
+              "speaker": "Colega",
+              "line": "Hey! Would you like to walk to a café after class today?",
+              "options": [
+                [
+                  "I'd love to! I'm going to finish my notes first, and then I'm free.",
+                  "adequada",
+                  "Adequada: aceitou com \"I'd love to!\" e explicou seu plano com \"I'm going to...\". Resposta seguinte: Awesome! Let's go after you finish."
+                ],
+                [
+                  "Yes, I'd love to. Free after class.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: resposta simpática e natural para um convite! Resposta seguinte: Great, see you then!"
+                ],
+                [
+                  "I'd love to, but I'm from Brasília.",
+                  "inadequada",
+                  "Inadequada: \"but\" após \"I'd love to\" deve introduzir um impedimento (como \"I'm busy\"), não a cidade de origem. Resposta seguinte: Haha, nice! Are you free or busy later?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Colega",
+              "line": "What are your plans for next weekend, and do you prefer quiet days or going out?",
+              "options": [
+                [
+                  "Next weekend I'm going to visit a museum, and I prefer going out with friends.",
+                  "adequada",
+                  "Adequada: respondeu plano futuro e preferência com clareza. Resposta seguinte: Sounds fun! Maybe we can explore a new area."
+                ],
+                [
+                  "Next weekend visit museum. Prefer going out.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: claro; use \"I'm going to visit\" para planos futuros. Resposta seguinte: Cool!"
+                ],
+                [
+                  "Yesterday I had a sandwich.",
+                  "inadequada",
+                  "Inadequada: falou do passado de ontem em vez de planos do próximo fim de semana e preferências. Resposta seguinte: Haha, good sandwich! What about next weekend?"
+                ]
+              ]
+            },
+            {
+              "speaker": "Colega",
+              "line": "Why do you want to improve your English right now?",
+              "options": [
+                [
+                  "I want to improve my English because I need to feel confident in daily life and at work.",
+                  "adequada",
+                  "Adequada: respondeu com \"I want to... because... I need to...\" de forma madura e direta. Resposta seguinte: Makes total sense — you're doing great!"
+                ],
+                [
+                  "Want improve because daily life and study.",
+                  "parcialmente adequada",
+                  "Parcialmente adequada: a motivação fica clara; pratique \"I want to improve because...\". Resposta seguinte: Great reason!"
+                ],
+                [
+                  "No, I'm busy today.",
+                  "inadequada",
+                  "Inadequada: \"No, I'm busy today\" serve para recusar convite, não para explicar por que quer melhorar o inglês. Resposta seguinte: Haha, fair! Why are you studying English?"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
       "quiz": [
         {
           "question": "Para convidar alguém para tomar um café de forma educada:",
@@ -2682,6 +3411,10 @@ window.CURRICULUM = {
       [
         "Is this the right bus?",
         "Este é o ônibus certo?"
+      ],
+      [
+        "I need to top up my Leap Card.",
+        "Preciso recarregar meu Leap Card."
       ],
       [
         "Can I pay by card?",

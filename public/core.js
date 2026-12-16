@@ -1,135 +1,20 @@
-(function (root) {
-  "use strict";
-  const MAX_SCORE = 10;
-  const STORAGE_KEY = "irishEnglishProgress";
-
-  function createEmptyProgress() {
-    return {
-      weeks: {},
-      dayChecks: {},
-      variations: {},
-      settings: { sequentialDays: true, speechRate: 0.88 },
-      quiz: { correct: 0, total: 0 },
-      flashcards: { known: [], review: [] },
-      tests: {}
-    };
-  }
-
-  function safeParse(raw) {
-    try { return raw ? JSON.parse(raw) : {}; } catch (_) { return {}; }
-  }
-
-  function loadProgress(storage, rawKey = STORAGE_KEY) {
-    const base = createEmptyProgress();
-    try {
-      if (!storage) return base;
-      const parsed = safeParse(storage.getItem(rawKey));
-      if (!parsed || typeof parsed !== "object") return base;
-      return {
-        weeks: parsed.weeks && typeof parsed.weeks === "object" ? parsed.weeks : {},
-        dayChecks: parsed.dayChecks && typeof parsed.dayChecks === "object" ? parsed.dayChecks : {},
-        variations: parsed.variations && typeof parsed.variations === "object" ? parsed.variations : {},
-        settings: {
-          sequentialDays: parsed.settings?.sequentialDays !== false,
-          speechRate: typeof parsed.settings?.speechRate === "number" ? parsed.settings.speechRate : 0.88
-        },
-        quiz: parsed.quiz && typeof parsed.quiz === "object"
-          ? { correct: Number(parsed.quiz.correct) || 0, total: Number(parsed.quiz.total) || 0 }
-          : { correct: 0, total: 0 },
-        flashcards: parsed.flashcards && typeof parsed.flashcards === "object"
-          ? {
-              known: Array.isArray(parsed.flashcards.known) ? parsed.flashcards.known : [],
-              review: Array.isArray(parsed.flashcards.review) ? parsed.flashcards.review : []
-            }
-          : { known: [], review: [] },
-        tests: parsed.tests && typeof parsed.tests === "object" ? parsed.tests : {}
-      };
-    } catch (_) {
-      return base;
-    }
-  }
-
-  function saveProgress(progress, storage, rawKey = STORAGE_KEY) {
-    try {
-      if (!storage) return false;
-      storage.setItem(rawKey, JSON.stringify(progress));
-      return true;
-    } catch (_) {
-      return false;
-    }
-  }
-
-  function scoreWeekendTest(values) {
-    if (!Array.isArray(values) || values.length !== 5) {
-      throw new Error("O teste precisa de cinco critérios.");
-    }
-    const clean = values.map(v => Math.max(0, Math.min(2, Number(v) || 0)));
-    const total = clean.reduce((a, b) => a + b, 0);
-    const band = total <= 3
-      ? "Repita os moldes principais"
-      : total <= 7
-        ? "Revise os pontos difíceis"
-        : "Avance e continue reciclando";
-    return { values: clean, total, max: MAX_SCORE, band };
-  }
-
-  function simulationFeedback(option) {
-    const allowed = ["adequada", "parcialmente adequada", "inadequada"];
-    const status = option && option.status;
-    if (!allowed.includes(status)) {
-      return { status: "inadequada", label: "Inadequada", explanation: "Esta opção não foi reconhecida." };
-    }
-    const labels = {
-      "adequada": "Adequada",
-      "parcialmente adequada": "Parcialmente adequada",
-      "inadequada": "Inadequada"
-    };
-    return {
-      status,
-      label: labels[status],
-      explanation: option.explanation || "Tente novamente usando o molde da aula."
-    };
-  }
-
-  function markFlashcard(progress, term, state) {
-    progress.flashcards = progress.flashcards || { known: [], review: [] };
-    const known = new Set(progress.flashcards.known || []);
-    const review = new Set(progress.flashcards.review || []);
-    known.delete(term);
-    review.delete(term);
-    if (state === "known") known.add(term);
-    else review.add(term);
-    progress.flashcards.known = Array.from(known);
-    progress.flashcards.review = Array.from(review);
-    return progress;
-  }
-
-  function completeWeek(progress, weekId) {
-    progress.weeks = progress.weeks || {};
-    progress.weeks[String(weekId)] = true;
-    return progress;
-  }
-
-  function quizResult(progress, correct) {
-    progress.quiz = progress.quiz || { correct: 0, total: 0 };
-    progress.quiz.total += 1;
-    if (correct) progress.quiz.correct += 1;
-    return progress;
-  }
-
-  const api = {
-    STORAGE_KEY,
-    MAX_SCORE,
-    createEmptyProgress,
-    loadProgress,
-    saveProgress,
-    scoreWeekendTest,
-    simulationFeedback,
-    markFlashcard,
-    completeWeek,
-    quizResult
-  };
-
-  if (typeof module !== "undefined" && module.exports) module.exports = api;
-  root.LearningCore = api;
-})(typeof window !== "undefined" ? window : globalThis);
+(function(root){"use strict";
+const MAX_SCORE=10,STORAGE_KEY="irishEnglishProgress",SCHEMA_VERSION=2,HOMEWORK_MINUTES=[10,15,30,60];
+const isRecord=v=>v!==null&&typeof v==="object"&&!Array.isArray(v);
+function createEmptyProgress(){return{schemaVersion:2,weeks:{},dayChecks:{},variations:{},settings:{sequentialDays:true,speechRate:.88,homeworkMinutes:10},quiz:{correct:0,total:0},flashcards:{known:[],review:[],schedule:{}},tests:{},studySessions:[]};}
+function safeParse(raw){try{const v=raw?JSON.parse(raw):{};return isRecord(v)?v:{};}catch(_){return{};}}
+function normalizeStudySessions(v){if(!Array.isArray(v))return[];return v.filter(x=>isRecord(x)&&Number(x.seconds)>0).slice(-500).map(x=>({weekId:Number.isInteger(Number(x.weekId))?Number(x.weekId):null,dayIndex:Number.isInteger(Number(x.dayIndex))?Number(x.dayIndex):null,seconds:Math.max(1,Math.min(14400,Math.round(Number(x.seconds)||0))),type:typeof x.type==="string"?x.type.slice(0,40):"study",completedAt:typeof x.completedAt==="string"?x.completedAt:null}));}
+function normalizeProgress(p){const base=createEmptyProgress();if(!isRecord(p))return base;const s=isRecord(p.settings)?p.settings:{},q=isRecord(p.quiz)?p.quiz:{},f=isRecord(p.flashcards)?p.flashcards:{};return{schemaVersion:2,weeks:isRecord(p.weeks)?p.weeks:{},dayChecks:isRecord(p.dayChecks)?p.dayChecks:{},variations:isRecord(p.variations)?p.variations:{},settings:{sequentialDays:s.sequentialDays!==false,speechRate:typeof s.speechRate==="number"?Math.max(.5,Math.min(1.5,s.speechRate)):.88,homeworkMinutes:HOMEWORK_MINUTES.includes(Number(s.homeworkMinutes))?Number(s.homeworkMinutes):10},quiz:{correct:Math.max(0,Number(q.correct)||0),total:Math.max(0,Number(q.total)||0)},flashcards:{known:Array.isArray(f.known)?f.known:[],review:Array.isArray(f.review)?f.review:[],schedule:isRecord(f.schedule)?f.schedule:{}},tests:isRecord(p.tests)?p.tests:{},studySessions:normalizeStudySessions(p.studySessions)};}
+function loadProgress(storage,key=STORAGE_KEY){try{return storage?normalizeProgress(safeParse(storage.getItem(key))):createEmptyProgress();}catch(_){return createEmptyProgress();}}
+function saveProgress(p,storage,key=STORAGE_KEY){try{if(!storage)return false;storage.setItem(key,JSON.stringify(normalizeProgress(p)));return true;}catch(_){return false;}}
+function setVariation(p,w,d,i,value){if(!isRecord(p.variations))p.variations={};const key=w+":"+d,a=Array.isArray(p.variations[key])&&p.variations[key].length===5?p.variations[key].slice():["","","","",""];i=Number(i);if(!Number.isInteger(i)||i<0||i>4)return p;a[i]=String(value??"").slice(0,500);p.variations[key]=a;return p;}
+function recordStudySession(p,s){if(!isRecord(p)||!isRecord(s))return p;if(!Array.isArray(p.studySessions))p.studySessions=[];const seconds=Math.round(Number(s.seconds)||0);if(seconds<1)return p;p.studySessions.push({weekId:Number.isInteger(Number(s.weekId))?Number(s.weekId):null,dayIndex:Number.isInteger(Number(s.dayIndex))?Number(s.dayIndex):null,seconds:Math.min(14400,seconds),type:typeof s.type==="string"?s.type.slice(0,40):"study",completedAt:typeof s.completedAt==="string"?s.completedAt:new Date().toISOString()});if(p.studySessions.length>500)p.studySessions=p.studySessions.slice(-500);return p;}
+function getStudyStats(p){const sessions=normalizeStudySessions(p&&p.studySessions),totalSeconds=sessions.reduce((n,x)=>n+x.seconds,0);return{sessions:sessions.length,totalSeconds,totalMinutes:Math.floor(totalSeconds/60),lastSessionAt:sessions.length?sessions[sessions.length-1].completedAt:null};}
+function scoreWeekendTest(v){if(!Array.isArray(v)||v.length!==5)throw new Error("O teste precisa de cinco critérios.");const values=v.map(x=>Math.max(0,Math.min(2,Number(x)||0))),total=values.reduce((a,b)=>a+b,0);return{values,total,max:MAX_SCORE,band:total<=3?"Repita os moldes principais":total<=7?"Revise os pontos difíceis":"Avance e continue reciclando"};}
+function simulationFeedback(o){const allowed=["adequada","parcialmente adequada","inadequada"],status=o&&o.status;if(!allowed.includes(status))return{status:"inadequada",label:"Inadequada",explanation:"Esta opção não foi reconhecida."};const labels={adequada:"Adequada","parcialmente adequada":"Parcialmente adequada",inadequada:"Inadequada"};return{status,label:labels[status],explanation:o.explanation||"Tente novamente usando o molde da aula."};}
+function markFlashcard(p,term,state){p.flashcards=isRecord(p.flashcards)?p.flashcards:{known:[],review:[],schedule:{}};const known=new Set(p.flashcards.known||[]),review=new Set(p.flashcards.review||[]);known.delete(term);review.delete(term);if(state==="known")known.add(term);else review.add(term);p.flashcards.known=[...known];p.flashcards.review=[...review];if(!isRecord(p.flashcards.schedule))p.flashcards.schedule={};return p;}
+function completeWeek(p,id){p.weeks=p.weeks||{};p.weeks[String(id)]=true;return p;}
+function quizResult(p,correct){p.quiz=p.quiz||{correct:0,total:0};p.quiz.total++;if(correct)p.quiz.correct++;return p;}
+const api={STORAGE_KEY,MAX_SCORE,SCHEMA_VERSION,HOMEWORK_MINUTES,createEmptyProgress,safeParse,normalizeProgress,loadProgress,saveProgress,setVariation,recordStudySession,getStudyStats,scoreWeekendTest,simulationFeedback,markFlashcard,completeWeek,quizResult};
+if(typeof module!=="undefined"&&module.exports)module.exports=api;root.LearningCore=api;
+})(typeof window!=="undefined"?window:globalThis);
