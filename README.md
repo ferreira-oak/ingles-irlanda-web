@@ -1,23 +1,39 @@
-# Plataforma de Inglês — Irlanda
+# Inglês para a Irlanda — versão 2.0
 
-Aplicação educacional interativa para estudo de inglês Elementary A1–A2.
+Plataforma interativa de inglês prático para brasileiros, com currículo Elementary A1–A2 organizado em oito semanas.
+
+## Evolução V2
+
+- Preserva a sequência original de oito semanas e 56 aulas diárias.
+- Amplia as simulações para dois cenários semanais com três turnos por cenário.
+- Versiona o progresso em schema V2 e migra dados salvos no formato anterior sem descartar semanas, checklists, variações, quizzes, flashcards ou testes.
+- Adiciona registro de sessões de estudo e métricas de tempo.
+- Permite selecionar a duração do dever de casa (10, 15, 30 ou 60 minutos).
+- Mantém autenticação e sincronização de progresso com Supabase.
+- Executa validação do currículo, dos assets e testes de regressão antes da publicação.
+
+## Estrutura principal
+
+- public/index.html: entrada da aplicação publicada.
+- public/app.js: controlador da interface, autenticação e interações.
+- public/core.js: regras de progresso, migração, persistência e métricas.
+- public/weeks.js: fonte de dados das oito semanas.
+- public/styles.css: interface responsiva.
+- public/supabase-config.js: configuração publicável do Supabase.
+- scripts/validate-project.js: validação do currículo e caminhos estáticos.
+- tests/: testes automatizados de regressão.
+
+## Desenvolvimento
+
+Requer Node.js 22 ou superior.
+
+    npm run validate
+    npm test
 
 ## Publicação
 
-O site é reconstruído e publicado no GitHub Pages pelo workflow
-`.github/workflows/deploy-pages.yml`.
+O workflow .github/workflows/deploy-pages.yml valida o projeto, monta o site a partir de public/ e envia o artefato oficial do GitHub Pages. A publicação só ocorre na branch main; Pull Requests executam validação e build sem publicar.
 
-## Backend
+## Supabase
 
-Autenticação e sincronização de progresso utilizam Supabase.
-A configuração pública fica em `supabase-config.js`.
-Não inclua chaves secret ou service_role no frontend.
-
-
-## Currículo pedagógico consolidado
-
-O arquivo `public/weeks.js` reúne o conteúdo do guia interativo v2 no mesmo esquema de dados consumido por `app.js`. A sequência original foi preservada: 8 semanas, 7 aulas por semana (56 aulas no total).
-
-Cada semana contém objetivo, moldes de fala com exemplos, vocabulário bilíngue, dica de pronúncia, aulas diárias, simulações, quizzes e teste de fim de semana. Os recursos finais incluem frases de sobrevivência, modelos de Speaking Test, revisão e aviso de que exemplos de imigração são apenas prática de idioma.
-
-Os exercícios diários oferecem alternativas quando aplicável, correção imediata e resposta comentada. Os testes semanais incluem compreensão oral com transcrição recolhida e questões interativas. A progressão, autenticação e sincronização Supabase continuam sob responsabilidade da aplicação existente.
+A autenticação e a sincronização utilizam Supabase. A configuração pública fica em public/supabase-config.js. Uma chave publishable/anon pode estar no frontend quando as políticas RLS estiverem corretas. Nunca inclua uma chave secret ou service_role no frontend.

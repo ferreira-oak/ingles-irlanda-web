@@ -4,9 +4,8 @@
   "private": true,
   "description": "Plataforma interativa de inglês prático para a Irlanda",
   "scripts": {
-    "validate": "node scripts/validate-project.js"
+    "validate": "node scripts/validate-project.js",
+    "test": "node --test tests/*.test.js"
   },
-  "engines": {
-    "node": ">=22"
-  }
+  "engines": { "node": ">=22" }
 }
