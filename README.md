@@ -37,3 +37,7 @@ O workflow .github/workflows/deploy-pages.yml valida o projeto, monta o site a p
 ## Supabase
 
 A autenticação e a sincronização utilizam Supabase. A configuração pública fica em public/supabase-config.js. Uma chave publishable/anon pode estar no frontend quando as políticas RLS estiverem corretas. Nunca inclua uma chave secret ou service_role no frontend.
+
+## Estado de homologação da V2
+
+O indicador exibido no painel mede o tempo registrado pelo cronômetro de dever de casa (não estima o tempo gasto fora dele). O workflow de Pull Request faz checkout explícito do SHA da branch de origem para evitar depender de uma referência temporária de merge.
