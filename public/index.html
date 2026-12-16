@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b35">
+  <meta name="description" content="Curso interativo de inglês prático para brasileiros: oito semanas, nível A1–A2.">
+  <title>Inglês para a Irlanda | Curso interativo A1–A2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Inglês para a Irlanda, início"><span class="brand-mark">EN</span><span>Inglês para a Irlanda<small>Elementary A1 → A2</small></span></a>
+    <button class="mobile-menu" id="menuToggle" aria-expanded="false" aria-controls="sidebar">☰ <span class="sr-only">Abrir navegação</span></button>
+    <div class="top-actions"><span class="level-pill">Curso de 8 semanas</span><span class="saved-status" id="accountStatus">Não conectado</span><button class="btn btn-outline btn-small" id="authOpen">Entrar / Criar conta</button><button class="btn btn-quiet" id="resetProgress">Zerar progresso</button></div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação do curso">
+      <div class="side-heading">SEU PERCURSO</div>
+      <nav id="weekNav" class="week-nav"></nav>
+      <div class="side-note"><strong>Ritmo sugerido</strong><span>60 minutos por aula</span><span>7 aulas + teste semanal</span><span>Avanço sequencial: conclua 5 dias ou alcance 4/10 no teste para liberar a próxima semana.</span></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <section class="hero" id="hero">
+        <div><p class="eyebrow">INGLÊS PRÁTICO · VIDA REAL</p><h1>Fale inglês para viver<br><em>o seu dia a dia na Irlanda.</em></h1><p>Aprenda com moldes de fala, escuta ativa e simulações. Comunicação primeiro; perfeição depois.</p></div>
+        <div class="hero-stats"><div><strong id="heroWeeks">0/8</strong><span>semanas concluídas</span></div><div><strong id="heroQuiz">0%</strong><span>acertos nos quizzes</span></div></div>
+      </section>
+      <section class="progress-panel" aria-label="Painel de progresso">
+        <div class="section-head"><div><p class="eyebrow">SEU PROGRESSO</p><h2>Continue de onde parou</h2></div><span class="saved-status" id="saveStatus" role="status">Salvo neste dispositivo</span></div>
+        <div class="progress-grid">
+          <article class="metric"><span>Semanas concluídas</span><strong id="metricWeeks">0/8</strong><div class="meter"><i id="weeksMeter"></i></div></article>
+          <article class="metric"><span>Acertos em quizzes</span><strong id="metricQuiz">0/0</strong><div class="meter"><i id="quizMeter"></i></div></article>
+          <article class="metric"><span>Flashcards dominados</span><strong id="metricCards">0</strong><small id="reviewCount">0 para revisar</small></article>
+          <article class="metric"><span>Testes de fim de semana</span><strong id="metricTests">0/8</strong><small>pontuações registradas</small></article>
+        </div>
+        <div class="test-history" id="testHistory" aria-live="polite"></div>
+      </section>
+      <section id="weekContent" aria-live="polite"></section>
+      <footer><span>Inglês para a Irlanda · A1–A2</span><span>Conteúdo baseado no ebook de 8 semanas fornecido.</span></footer>
+    </main>
+  </div>
+  <div class="auth-backdrop" id="authBackdrop" hidden>
+    <section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="auth-close" id="authClose" aria-label="Fechar">×</button>
+      <p class="eyebrow">CONTA E SINCRONIZAÇÃO</p>
+      <h2 id="authTitle">Acesse seu progresso</h2>
+      <p class="mini-copy">Entre com seu e-mail e senha para continuar seus estudos em outros dispositivos.</p>
+      <form id="authForm">
+        <label for="authEmail">E-mail</label><input id="authEmail" type="email" autocomplete="email" required placeholder="voce@email.com">
+        <label for="authPassword">Senha</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" required placeholder="Mínimo de 8 caracteres">
+        <div class="auth-actions"><button class="btn btn-primary" type="submit" id="signInBtn">Entrar</button><button class="btn btn-outline" type="button" id="signUpBtn">Criar conta</button></div>
+      </form>
+      <button class="auth-link" id="resetPassword">Esqueci minha senha</button>
+      <form id="newPasswordForm" hidden>
+        <label for="newPassword">Nova senha</label><input id="newPassword" type="password" minlength="8" autocomplete="new-password" required placeholder="Mínimo de 8 caracteres">
+        <button class="btn btn-primary" type="submit">Salvar nova senha</button>
+      </form>
+      <button class="auth-link signout-link" id="signOutBtn" hidden>Sair da conta</button>
+      <p class="auth-message" id="authMessage" role="status" aria-live="polite"></p>
+      <p class="auth-privacy">Seu progresso é privado. Cada conta só pode acessar os próprios dados.</p>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="weeks.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
